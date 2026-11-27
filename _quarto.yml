@@ -1,5 +1,8 @@
 project:
   type: website
+  resources:
+    - Proyectos/precipitacionMex/assets
+    - Proyectos/precipitacionMex/data
 
 website:
   title: "Ecología, ciudades e información"

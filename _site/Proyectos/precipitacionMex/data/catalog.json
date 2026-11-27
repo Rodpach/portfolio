@@ -1,0 +1,46 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-11-27T03:59:07Z",
+  "source": "SMN/CONAGUA + INEGI",
+  "spatial_unit": "station",
+  "variables": {
+    "precipitation": {
+      "label": "Precipitación mensual",
+      "unit": "mm",
+      "latest_period": "2026-10",
+      "periods": {
+        "first": "2013-01",
+        "last": "2026-10"
+      },
+      "stations": 2195,
+      "file": "precipitation/monthly/series.json",
+      "stations_file": "stations_precipitation.json",
+      "bytes": 1804662,
+      "duplicate_policy": "colisiones (id, periodo) resueltas con la ultima observacion del GPKG; duplicados documentados en DATA_DICTIONARY.md"
+    },
+    "temperature": {
+      "label": "Temperatura media mensual",
+      "unit": "°C",
+      "latest_period": "2026-10",
+      "periods": {
+        "first": "2013-01",
+        "last": "2026-10"
+      },
+      "stations": 4783,
+      "file": "temperature/monthly/series.json",
+      "stations_file": "stations_temperature.json",
+      "bytes": 4065373,
+      "duplicate_policy": "colisiones (id, periodo) resueltas con la ultima observacion del GPKG; duplicados documentados en DATA_DICTIONARY.md"
+    }
+  },
+  "boundaries": {
+    "file": "boundaries/mexico.geojson",
+    "bytes": 97064,
+    "source_year": 2019
+  },
+  "known_issues": [
+    "id_estacion no es comparable entre variables",
+    "duplicados (id_estacion, fecha) conservados",
+    "NOM_ENT ausente en estaciones fuera de la capa INEGI 2019"
+  ]
+}

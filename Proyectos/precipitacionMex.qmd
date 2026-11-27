@@ -1,0 +1,183 @@
+---
+title: "Precipitación y temperatura en México"
+description: "_Visualizador interactivo de estaciones del SMN/CONAGUA: explora series mensuales, dibuja territorios y compara hasta cuatro regiones. ¡Explóralo en la app!_"
+date: "11/27/2026"
+categories:
+  - Análisis espacial
+  - Ciencia de datos
+  - Climatología
+  - App interactiva
+  - Dashboard
+image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Falling_rain_in_mexico.jpg"
+format:
+  html:
+    page-layout: full
+    css:
+      - precipitacionMex/assets/css/app.css
+    include-in-header:
+      - text: |
+          <link rel="stylesheet" href="precipitacionMex/assets/vendor/leaflet/leaflet.css">
+          <link rel="stylesheet" href="precipitacionMex/assets/vendor/leaflet-draw/leaflet.draw.css">
+    include-after-body:
+      - text: |
+          <script>window.CLIMAMX_DATA_BASE = "precipitacionMex/data/";</script>
+          <script src="precipitacionMex/assets/vendor/leaflet/leaflet.js"></script>
+          <script src="precipitacionMex/assets/vendor/leaflet-draw/leaflet.draw.js"></script>
+          <script src="precipitacionMex/assets/vendor/turf/turf.min.js"></script>
+          <script src="precipitacionMex/assets/vendor/echarts/echarts.min.js"></script>
+          <script src="precipitacionMex/data/embed.js"></script>
+          <script src="precipitacionMex/assets/js/app.js"></script>
+---
+
+::: intro
+Este visualizador permite explorar la **precipitación mensual** y la **temperatura media** registradas por las estaciones del SMN/CONAGUA en México entre 2013 y 2026. Puedes filtrar por variable y periodo, dibujar rectángulos o polígonos para definir territorios, importar los tuyos en KML/GPKG y comparar hasta cuatro territorios con estadísticas y gráficas. Todo se procesa en el navegador: no hay servidor ni base de datos que configurar.
+:::
+
+::: descargas
+<button id="descargar-completos" class="btn-descarga">
+
+Descargar datos completos
+
+</button>
+
+<button id="descargar-seleccion" class="btn-descarga">
+
+Descargar datos seleccionados
+
+</button>
+:::
+
+:::: panel
+### Consulta
+
+::: controles
+<label>Variable <select id="variable"> <option value="precipitation">Precipitación mensual (mm)</option> <option value="temperature">Temperatura media (°C)</option> </select> </label> <label>Periodo <select id="periodo"></select> </label>
+:::
+
+<p class="leyenda">
+
+Elige una caja activa y dibuja un rectángulo/polígono en el mapa o sube un archivo **GeoJSON** para asignarlo a esa caja. <b>GeoJSON en EPSG:4326 (WGS 84, lon/lat) y menor a 2 MB</b>; si está en otra proyección o es más pesado, reproyéctalo y simplifícalo antes de subirlo.
+
+</p>
+::::
+
+::: {#mapa}
+:::
+
+::::::::::::::::::: panel
+### Territorios en comparación
+
+<p class="leyenda">
+
+Cada caja muestra la serie media del territorio asignado. Marca <b>Caja activa</b> en la que quieras actualizar y luego dibuja en el mapa o sube una capa.
+
+</p>
+
+:::::: {#territorio-0 .territorio}
+::: territorio-head
+<h4>Caja 1</h4>
+
+<label class="activa"><input type="radio" name="caja-activa" value="0" checked> Caja activa</label>
+:::
+
+::: territorio-acciones
+<button class="btn-caja" data-importar="0">
+
+Importar GeoJSON
+
+</button>
+
+<button class="btn-caja" data-png="0">
+
+Descargar PNG
+
+</button>
+
+<label class="modo"><input type="checkbox" data-modo="0"> Series mensuales por año (± Desviación estándar)</label>
+:::
+
+::: {#grafica-0 .grafica}
+:::
+::::::
+
+:::::: {#territorio-1 .territorio}
+::: territorio-head
+<h4>Caja 2</h4>
+
+<label class="activa"><input type="radio" name="caja-activa" value="1"> Caja activa</label>
+:::
+
+::: territorio-acciones
+<button class="btn-caja" data-importar="1">
+
+Importar GeoJSON
+
+</button>
+
+<button class="btn-caja" data-png="1">
+
+Descargar PNG
+
+</button>
+
+<label class="modo"><input type="checkbox" data-modo="1"> Series mensuales por año (± Desviación estándar)</label>
+:::
+
+::: {#grafica-1 .grafica}
+:::
+::::::
+
+:::::: {#territorio-2 .territorio}
+::: territorio-head
+<h4>Caja 3</h4>
+
+<label class="activa"><input type="radio" name="caja-activa" value="2"> Caja activa</label>
+:::
+
+::: territorio-acciones
+<button class="btn-caja" data-importar="2">
+
+Importar GeoJSON
+
+</button>
+
+<button class="btn-caja" data-png="2">
+
+Descargar PNG
+
+</button>
+
+<label class="modo"><input type="checkbox" data-modo="2"> Series mensuales por año (± Desviación estándar)</label>
+:::
+
+::: {#grafica-2 .grafica}
+:::
+::::::
+
+:::::: {#territorio-3 .territorio}
+::: territorio-head
+<h4>Caja 4</h4>
+
+<label class="activa"><input type="radio" name="caja-activa" value="3"> Caja activa</label>
+:::
+
+::: territorio-acciones
+<button class="btn-caja" data-importar="3">
+
+Importar GeoJSON
+
+</button>
+
+<button class="btn-caja" data-png="3">
+
+Descargar PNG
+
+</button>
+
+<label class="modo"><input type="checkbox" data-modo="3"> Series mensuales por año (± Desviación estándar)</label>
+:::
+
+::: {#grafica-3 .grafica}
+:::
+::::::
+:::::::::::::::::::
