@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-06T15:08:53.177609+00:00",
+  "generated_at": "2026-12-07T00:44:59.345305+00:00",
   "selection": "consultation_window",
   "consultation_month": "2026-12",
   "window_months": 12,
@@ -1297,6 +1297,33 @@
       "volume": "278"
     },
     {
+      "article_id": "art_0261f2eddcc1d570fcea",
+      "title": "Digital twin maturity in disaster risk reduction: A scoping review and analytical framework for smart urban resilience",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2027-02",
+      "publication_date": "2027-02-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126011479?dgcid=rss_sd_all",
+      "authors": "Kimia Chenary, Tan Yigitcanlar, Alessio Russo, Thomas Sanchez",
+      "category_primary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos",
+        "color": "#6B7180"
+      },
+      "category_secondary": {
+        "code": "INF",
+        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
+      },
+      "tags": [],
+      "summary_es": null,
+      "classification_note": "Digital twin for urban disaster resilience",
+      "year": 2027,
+      "volume": "181"
+    },
+    {
       "article_id": "art_ff32a09cf17e6c599e5f",
       "title": "Conditional cooling from large-scale urban afforestation: ecosystem functioning and planning implications",
       "journal": "Landscape and Urban Planning",
@@ -1702,7 +1729,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Manure treatment transaction costs China",
+      "classification_note": "Transaction cost barriers to manure treatment in Chinese pig farms",
       "year": 2027,
       "volume": "421"
     },
@@ -1728,10 +1755,11 @@
         "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
       },
       "tags": [
-        "modelacion"
+        "modelacion",
+        "ciudad"
       ],
       "summary_es": null,
-      "classification_note": "Ventilation corridor model for urban heat mitigation",
+      "classification_note": "Ventilation corridor model coupling circuit theory for urban heat mitigation",
       "year": 2027,
       "volume": "421"
     },
@@ -1835,7 +1863,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Sphagnum harvesting Patagonian peatland",
+      "classification_note": "Sphagnum moss harvesting and CO2 sink recovery in Patagonian peatland",
       "year": 2027,
       "volume": "421"
     },
@@ -1892,10 +1920,11 @@
       },
       "tags": [
         "observacion_de_campo",
+        "ciudad",
         "NorthAmerica"
       ],
       "summary_es": null,
-      "classification_note": "Urban stormwater BMP water quality US",
+      "classification_note": "Temporal patterns in urban stormwater BMP water quality performance in US",
       "year": 2027,
       "volume": "421"
     },
@@ -1915,7 +1944,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Photocatalytic uranium reduction, not urban",
+      "classification_note": "Photocatalytic uranium reduction using sodium-functionalized carbon nitride",
       "year": 2027,
       "volume": "421"
     },
@@ -1988,7 +2017,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Wetland urine treatment, not urban ecology",
+      "classification_note": "Wetland modules for urine treatment and bioelectricity, not urban ecology",
       "year": 2027,
       "volume": "421"
     },
@@ -2069,7 +2098,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Reservoir fish assemblage mountain river",
+      "classification_note": "Reservoir effects on fish assemblage in regulated mountain river, China",
       "year": 2027,
       "volume": "421"
     },
@@ -2202,7 +2231,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Agricultural land conversion, not urban",
+      "classification_note": "Paddy-to-upland conversion effects on soil carbon in subtropical region",
       "year": 2027,
       "volume": "421"
     },
@@ -2222,7 +2251,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Antibiotic resistance genes bullfrog aquaculture",
+      "classification_note": "Antibiotic resistance genes in bullfrog aquaculture sediments",
       "year": 2027,
       "volume": "421"
     },
@@ -2331,7 +2360,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Microplastics antibiotic resistome meta-analysis",
+      "classification_note": "Micro/nanoplastics and antibiotic resistome in soil-plant continuum",
       "year": 2027,
       "volume": "421"
     },
@@ -2356,9 +2385,12 @@
         "code": "AGU",
         "name": "Agua, suelo e hidrología urbana"
       },
-      "tags": [],
+      "tags": [
+        "experimento",
+        "ciudad"
+      ],
       "summary_es": null,
-      "classification_note": "Waste tyre permeable kerb field performance",
+      "classification_note": "Field performance of waste tyre permeable kerb systems in urban areas",
       "year": 2027,
       "volume": "421"
     },
@@ -2408,7 +2440,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Carbon utilisation downstream of large dam",
+      "classification_note": "Carbon utilisation by invertebrates downstream of large dam",
       "year": 2027,
       "volume": "421"
     },
@@ -2428,7 +2460,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Soil salinization agricultural plain mapping",
+      "classification_note": "Soil salinization mapping in semi-arid agricultural plain, not urban",
       "year": 2027,
       "volume": "421"
     },
@@ -2448,7 +2480,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Grazing desert steppe biodiversity",
+      "classification_note": "Grazing effects on biodiversity in desert steppe, not urban",
       "year": 2027,
       "volume": "421"
     },
@@ -2620,7 +2652,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Reservoir thermal response, not urban",
+      "classification_note": "Temperature control curtain effects on deep reservoir hydrodynamics",
       "year": 2027,
       "volume": "421"
     },
@@ -2640,7 +2672,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "ARG dynamics Three Gorges Reservoir",
+      "classification_note": "Hydrological regulation shaping ARGs in Three Gorges Reservoir sediments",
       "year": 2027,
       "volume": "421"
     },
@@ -2660,7 +2692,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Biochar soil remediation, not urban ecology",
+      "classification_note": "Soil remediation technology for saline-alkali soils, not urban-focused",
       "year": 2027,
       "volume": "421"
     },
@@ -2831,7 +2863,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Grassland policy Inner Mongolia China",
+      "classification_note": "Grassland productivity stability after ecological compensation in Inner Mongolia",
       "year": 2027,
       "volume": "421"
     },
@@ -2882,7 +2914,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Social LCA waste management low-income",
+      "classification_note": "Social LCA for waste management in mid-/low-income countries",
       "year": 2027,
       "volume": "421"
     },
@@ -2902,7 +2934,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Desalination brine circular resources review",
+      "classification_note": "Desalination brine management review, not urban ecology focused",
       "year": 2027,
       "volume": "421"
     },
@@ -3009,11 +3041,21 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S0301479726029130?dgcid=rss_sd_all",
       "authors": "Ezgi Budak Cotel, Kei Ishida, Junsei Shichida, Ali Ercan",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos",
+        "color": "#6B7180"
+      },
+      "category_secondary": {
+        "code": "AGU",
+        "name": "Agua, suelo e hidrología urbana"
+      },
+      "tags": [
+        "modelacion",
+        "ciudad"
+      ],
       "summary_es": null,
-      "classification_note": "Deep learning hydrology flood case study",
+      "classification_note": "Deep learning extrapolation limits in hydrology with urban flood case study",
       "year": 2027,
       "volume": "421"
     },
@@ -3033,7 +3075,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Microalgal sludge PFAS exposure lab study",
+      "classification_note": "Microalgal-bacterial sludge under PFAS exposure, wastewater treatment",
       "year": 2027,
       "volume": "421"
     },
@@ -3175,7 +3217,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Restoration modes red soil erosion region",
+      "classification_note": "Restoration modes effects on soil aggregates in red soil erosion region",
       "year": 2027,
       "volume": "421"
     },
@@ -3266,7 +3308,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Ecosystem service value land use change",
+      "classification_note": "Ecosystem service value dynamics under land use change, regional scale",
       "year": 2027,
       "volume": "421"
     },
@@ -3316,7 +3358,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Mangrove restoration soil fluxes China",
+      "classification_note": "Soil CO2 and CH4 fluxes across mangrove restoration ages in southern China",
       "year": 2027,
       "volume": "421"
     },
@@ -3396,7 +3438,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Agricultural watershed nitrate export",
+      "classification_note": "Cover crops and nitrogen reduction in agricultural Great Lakes watershed",
       "year": 2027,
       "volume": "421"
     },
@@ -3447,7 +3489,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Carbon sequestration Yellow River Basin",
+      "classification_note": "Carbon sequestration in Yellow River Basin, regional scale not urban",
       "year": 2027,
       "volume": "421"
     },
@@ -3559,7 +3601,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Pesticide biodegradation lab study",
+      "classification_note": "Biodegradation of procymidone by Bacillus subtilis, lab study",
       "year": 2027,
       "volume": "421"
     },
@@ -3729,7 +3771,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Photocatalyst tetracycline degradation",
+      "classification_note": "Tetracycline degradation by WO3/g-C3N4 photocatalyst, lab study",
       "year": 2027,
       "volume": "421"
     },
@@ -3780,7 +3822,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Human-wildlife conflict in rural China",
+      "classification_note": "Human-wildlife conflict in rural Three-River Source Region, China",
       "year": 2027,
       "volume": "421"
     },
@@ -3796,11 +3838,22 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S0301479726029932?dgcid=rss_sd_all",
       "authors": "Yujie Yang, Min Xu, Heyi Guo, Xinwei Yang, Kaimin Wang, Xiaotong Gao, Jingbo Li, Zishen Li, Xin Zhang, Rong Cai, Chunxiang Cao",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos",
+        "color": "#6B7180"
+      },
+      "category_secondary": {
+        "code": "AGU",
+        "name": "Agua, suelo e hidrología urbana"
+      },
+      "tags": [
+        "teledeteccion",
+        "modelacion",
+        "sitio"
+      ],
       "summary_es": null,
-      "classification_note": "Soil salinity mapping coastal zones",
+      "classification_note": "High-resolution soil salinity mapping in data-scarce coastal zones",
       "year": 2027,
       "volume": "421"
     },
@@ -3827,7 +3880,7 @@
       },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Governance, landscape restoration",
+      "classification_note": "Governance and landscape restoration initiatives",
       "year": 2026,
       "volume": "8",
       "issue": "12"
@@ -3848,7 +3901,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Speculative ecologies, more-than-human",
+      "classification_note": "Speculative ecologies through play",
       "year": 2026,
       "volume": "8",
       "issue": "12"
@@ -3871,16 +3924,15 @@
         "color": "#587A3E"
       },
       "category_secondary": {
-        "code": "PLA",
-        "name": "Planificación, gobernanza y gestión urbana"
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
       },
       "tags": [
         "aves",
-        "ciudad",
         "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Online crow trade, urban, China",
+      "classification_note": "Online crow trade patterns using AI",
       "year": 2026,
       "volume": "8",
       "issue": "12"
@@ -3903,12 +3955,14 @@
         "color": "#8A684F"
       },
       "category_secondary": {
-        "code": "PLA",
-        "name": "Planificación, gobernanza y gestión urbana"
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
       },
-      "tags": [],
+      "tags": [
+        "revision_sistematica"
+      ],
       "summary_es": null,
-      "classification_note": "Restoration frameworks, literature review",
+      "classification_note": "Restoration frameworks literature review",
       "year": 2026,
       "volume": "8",
       "issue": "12"
@@ -3929,7 +3983,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Cover picture, issue info",
+      "classification_note": "Cover picture and issue information",
       "year": 2026,
       "volume": "8",
       "issue": "12"
@@ -3950,7 +4004,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Correction notice, sea turtles",
+      "classification_note": "Correction to sea turtle conservation study",
       "year": 2026,
       "volume": "8",
       "issue": "12"
@@ -4019,8 +4073,7 @@
       "category_primary": null,
       "category_secondary": null,
       "tags": [
-        "Asia",
-        "ciudad"
+        "Asia"
       ],
       "summary_es": null,
       "classification_note": "Geografías reproductivas académicas mujeres Turquía",
@@ -4062,8 +4115,7 @@
       "category_primary": null,
       "category_secondary": null,
       "tags": [
-        "Asia",
-        "ciudad"
+        "Asia"
       ],
       "summary_es": null,
       "classification_note": "Infraestructura digital, mercados datos, descarbonización China",
@@ -4293,12 +4345,10 @@
         "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
       },
       "tags": [
-        "ciudad",
-        "modelacion",
         "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Planificación de infraestructura azul-verde en Bangkok",
+      "classification_note": "Surface heat attribution for blue-green infrastructure planning in Bangkok",
       "year": 2026,
       "volume": "153"
     },
@@ -4324,11 +4374,10 @@
         "name": "Restauración y manejo ecológico"
       },
       "tags": [
-        "ciudad",
-        "observacion_de_campo"
+        "NorthAmerica"
       ],
       "summary_es": null,
-      "classification_note": "Coastal NBS implemented, Sears Point",
+      "classification_note": "Coastal nature-based solution, San Pablo Bay",
       "year": 2026,
       "volume": "420"
     },
@@ -4347,8 +4396,7 @@
       "category_primary": null,
       "category_secondary": null,
       "tags": [
-        "Asia",
-        "ciudad"
+        "Asia"
       ],
       "summary_es": null,
       "classification_note": "Turismo y presión precios suelo municipios Japón",
@@ -4371,7 +4419,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Agricultural watershed nutrient loss",
+      "classification_note": "Agricultural watershed, nutrient loss",
       "year": 2026,
       "volume": "420"
     },
@@ -4468,11 +4516,21 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S030147972602952X?dgcid=rss_sd_all",
       "authors": "Maria Carla Queiroz Diniz de Oliveira, Carolina Girotti, Pedro José Perez Martinez, Maria de Fátima Andrade, Prashant Kumar, Regina Maura de Miranda",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana",
+        "color": "#8A704E"
+      },
+      "category_secondary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico"
+      },
+      "tags": [
+        "ciudad",
+        "LatAm"
+      ],
       "summary_es": null,
-      "classification_note": "Air quality policy, urban but not ecology",
+      "classification_note": "Vehicle emission policies and air quality in São Paulo metropolitan area",
       "year": 2026,
       "volume": "420"
     },
@@ -4488,11 +4546,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010577?dgcid=rss_sd_all",
       "authors": "I.B. Freire, L. Gobatti, M. Behnisch, J.P. Leitão",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "INF",
+        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza",
+        "color": "#4D7880"
+      },
+      "category_secondary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Blue-green infrastructure heat retreat mobile",
       "year": 2026
     },
     {
@@ -4597,11 +4662,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010528?dgcid=rss_sd_all",
       "authors": "Xuqiang Shao, Xuchen Zhang, Ziye Zhao, Ze Wu, Mingyu Li",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos",
+        "color": "#6B7180"
+      },
+      "category_secondary": {
+        "code": "AGU",
+        "name": "Agua, suelo e hidrología urbana"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Digital twins air quality graph diffusion",
       "year": 2026
     },
     {
@@ -4991,9 +5063,11 @@
       "authors": "Xiaohan Xu, Wei Ma, Zhiheng Shi, Xiaotong Xu, Bin He, Kairui Feng",
       "category_primary": null,
       "category_secondary": null,
-      "tags": [],
+      "tags": [
+        "NorthAmerica"
+      ],
       "summary_es": null,
-      "classification_note": "Congestión vehículos eléctricos EE.UU.",
+      "classification_note": "Urban congestion electric vehicles US cities",
       "year": 2026,
       "volume": "153"
     },
@@ -5070,7 +5144,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Renovación de edificios y energía, no ecología urbana",
+      "classification_note": "Building renovation review, not urban ecology focus",
       "year": 2026,
       "volume": "153"
     },
@@ -5248,6 +5322,7 @@
       },
       "tags": [
         "modelacion",
+        "SIG",
         "ciudad"
       ],
       "summary_es": null,
@@ -5301,8 +5376,7 @@
       "category_primary": null,
       "category_secondary": null,
       "tags": [
-        "Europa",
-        "ciudad"
+        "Europa"
       ],
       "summary_es": null,
       "classification_note": "Procesos desarrollo residencial neerlandés",
@@ -5328,12 +5402,10 @@
       },
       "category_secondary": null,
       "tags": [
-        "ciudad",
-        "observacion_de_campo",
         "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Dinámica de calor superficial en Gujarat, India",
+      "classification_note": "Two decades of surface heat dynamics in Gujarat, India",
       "year": 2026,
       "volume": "153"
     },
@@ -5437,7 +5509,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "UV-LED/chlorine disinfection trade-offs",
+      "classification_note": "UV-LED/chlorine disinfection, resistome",
       "year": 2026,
       "volume": "420"
     },
@@ -5485,8 +5557,7 @@
       "category_primary": null,
       "category_secondary": null,
       "tags": [
-        "Asia",
-        "ciudad"
+        "Asia"
       ],
       "summary_es": null,
       "classification_note": "Transbordos y descuentos tarifa integrada Seúl",
@@ -5536,11 +5607,15 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010590?dgcid=rss_sd_all",
       "authors": "Yilin Chen, Jiachuan Yang, Ting Fong May Chui",
-      "category_primary": null,
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Pedestrian thermal stress building energy tradeoffs",
       "year": 2026
     },
     {
@@ -5559,7 +5634,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Apertura comercial, TIC, urbanización, energía limpia",
+      "classification_note": "Apertura comercial, TIC, urbanización energía limpia",
       "year": 2026,
       "volume": "180"
     },
@@ -5642,7 +5717,7 @@
         "ciudad"
       ],
       "summary_es": null,
-      "classification_note": "Síntesis sistemática investigación subsidencia suelo urbano",
+      "classification_note": "Síntesis sistemática investigación subsidencia urbana",
       "year": 2026,
       "volume": "180"
     },
@@ -5709,11 +5784,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010498?dgcid=rss_sd_all",
       "authors": "Marzieh Momeni, Sina Sadri-Shojaei, Reza Kerachian",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "AGU",
+        "name": "Agua, suelo e hidrología urbana",
+        "color": "#397A91"
+      },
+      "category_secondary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Urban water sustainability social-ecological-technological",
       "year": 2026,
       "volume": "153"
     },
@@ -5734,16 +5816,10 @@
         "name": "Clima urbano y confort térmico",
         "color": "#54718A"
       },
-      "category_secondary": {
-        "code": "PAI",
-        "name": "Ecología del paisaje y conectividad"
-      },
-      "tags": [
-        "ciudad",
-        "modelacion"
-      ],
+      "category_secondary": null,
+      "tags": [],
       "summary_es": null,
-      "classification_note": "Urban mountain-lake microclimate effects",
+      "classification_note": "Urban microclimate, mountain-lake landscape",
       "year": 2026,
       "volume": "420"
     },
@@ -5759,11 +5835,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010607?dgcid=rss_sd_all",
       "authors": "Yuandong Wang, Jiahui Zhou, Yuyao Wang, Lihong Meng",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
+      "category_secondary": {
+        "code": "INF",
+        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
+      },
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Topography surface heat island 41 cities China",
       "year": 2026
     },
     {
@@ -5781,11 +5866,10 @@
       "category_primary": null,
       "category_secondary": null,
       "tags": [
-        "Asia",
-        "ciudad"
+        "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Disponibilidad servicios alimentarios y tendencia permanencia Fukuoka",
+      "classification_note": "Disponibilidad servicios alimentación y permanencia Fukuoka",
       "year": 2026,
       "volume": "180"
     },
@@ -5851,11 +5935,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010413?dgcid=rss_sd_all",
       "authors": "Mingqian Li, Yiyang He, Shengquan Che",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
+      "category_secondary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Thermal exposure human responses public spaces",
       "year": 2026,
       "volume": "153"
     },
@@ -6307,7 +6398,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Eficacia intercambio recursos entre pares resiliencia comunitaria",
+      "classification_note": "Eficacia intercambio recursos entre pares resiliencia",
       "year": 2026,
       "volume": "180"
     },
@@ -6472,7 +6563,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Perovskite, peracetic acid activation",
+      "classification_note": "Perovskite catalyst, peracetic acid",
       "year": 2026,
       "volume": "420"
     },
@@ -6493,14 +6584,15 @@
         "name": "Métodos, monitoreo y ciencia de datos",
         "color": "#6B7180"
       },
-      "category_secondary": null,
+      "category_secondary": {
+        "code": "PAI",
+        "name": "Ecología del paisaje y conectividad"
+      },
       "tags": [
-        "revision_sistematica",
-        "modelacion",
-        "teledeteccion"
+        "revision_sistematica"
       ],
       "summary_es": null,
-      "classification_note": "Revisión sistemática morfología y contaminación aire",
+      "classification_note": "Systematic review on air pollution and urban morphology methods",
       "year": 2026,
       "volume": "153"
     },
@@ -6520,7 +6612,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Carbon policy, electricity market China",
+      "classification_note": "Energy market simulation, not ecology",
       "year": 2026,
       "volume": "420"
     },
@@ -6540,7 +6632,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Coal gasification slag flotation",
+      "classification_note": "Coal gasification slag, flotation",
       "year": 2026,
       "volume": "420"
     },
@@ -6596,8 +6688,8 @@
         "name": "Métodos, monitoreo y ciencia de datos"
       },
       "tags": [
-        "métodos",
-        "teoría"
+        "teoría",
+        "modelacion"
       ],
       "summary_es": null,
       "classification_note": "Marco cualitativo para evaluación de sostenibilidad urbana",
@@ -7078,11 +7170,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010310?dgcid=rss_sd_all",
       "authors": "Yingjie Li, Shanshan Chen, Sihan Zhou, Jing Yang, Shasha Wang, Huazhong Ren, Liding Chen",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
+      "category_secondary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Shade resources thermal demand urban inequality",
       "year": 2026,
       "volume": "153"
     },
@@ -7098,11 +7197,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010425?dgcid=rss_sd_all",
       "authors": "Hao Wu, Rengui Jiang, Wen Li",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
+      "category_secondary": {
+        "code": "PAI",
+        "name": "Ecología del paisaje y conectividad"
+      },
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Carbon-sink-thermal effects land-use change agglomerations",
       "year": 2026,
       "volume": "153"
     },
@@ -7282,11 +7390,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010188?dgcid=rss_sd_all",
       "authors": "Puyang Liu, Xian-Xiang Li, Pengyu Jie, Rui Xin, Sirui Zhu, Lup Wai Chew",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
+      "category_secondary": {
+        "code": "INF",
+        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
+      },
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Rooftop photovoltaics thermal responses Singapore WRF",
       "year": 2026,
       "volume": "153"
     },
@@ -7426,9 +7543,11 @@
       "authors": "Haruka Kato, Kenta Arai",
       "category_primary": null,
       "category_secondary": null,
-      "tags": [],
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Ciudad inteligente gasto sanitario Japón",
+      "classification_note": "Smart city healthcare expenditure Japan",
       "year": 2026
     },
     {
@@ -7477,7 +7596,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Microplastics, ozonation water treatment",
+      "classification_note": "Water treatment, microplastics, ozonation",
       "year": 2026,
       "volume": "420"
     },
@@ -7761,12 +7880,11 @@
         "name": "Métodos, monitoreo y ciencia de datos"
       },
       "tags": [
-        "ciudad",
         "SIG",
-        "modelacion"
+        "ciudad"
       ],
       "summary_es": null,
-      "classification_note": "Zonificación urbana con SIG y CommunityViz",
+      "classification_note": "GIS planning support system for urban zoning analytics",
       "year": 2026,
       "volume": "153"
     },
@@ -7937,12 +8055,10 @@
         "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
       },
       "tags": [
-        "ciudad",
-        "teledeteccion",
-        "modelacion"
+        "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Gobernanza espacial de azoteas en megaciudad",
+      "classification_note": "Rooftop utilization low-carbon governance mega-city",
       "year": 2026,
       "volume": "153"
     },
@@ -7998,11 +8114,10 @@
         "name": "Ecología del paisaje y conectividad"
       },
       "tags": [
-        "mamiferos",
-        "ciudad"
+        "mamiferos"
       ],
       "summary_es": null,
-      "classification_note": "Roadkill, corridors, carnivore mitigation",
+      "classification_note": "Carnivore roadkill, corridors, Türkiye",
       "year": 2026,
       "volume": "420"
     },
@@ -8027,10 +8142,7 @@
         "code": "PAI",
         "name": "Ecología del paisaje y conectividad"
       },
-      "tags": [
-        "mamiferos",
-        "sitio"
-      ],
+      "tags": [],
       "summary_es": null,
       "classification_note": "Road effects on rodent seed dispersal",
       "year": 2026,
@@ -8048,11 +8160,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010206?dgcid=rss_sd_all",
       "authors": "Qian Wang, Lan Luo, Jun Xiao, Yi Peng, Yongjian Zhu, Haibo Zhang, Helen Zheng, Faith Ka Shun Chan, Haikun Wang",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana",
+        "color": "#8A704E"
+      },
+      "category_secondary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Public demands government responsiveness extreme heat",
       "year": 2026,
       "volume": "153"
     },
@@ -8102,7 +8221,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Retraction notice pepper hydrogen sulfide",
+      "classification_note": "No es artículo de investigación; requiere revisión manual",
       "year": 2026,
       "volume": "420"
     },
@@ -8122,7 +8241,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Retraction notice chickpea chromium",
+      "classification_note": "No es artículo de investigación; requiere revisión manual",
       "year": 2026
     },
     {
@@ -8141,7 +8260,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Retraction notice transfer learning wastewater",
+      "classification_note": "No es artículo de investigación; requiere revisión manual",
       "year": 2026,
       "volume": "420"
     },
@@ -8157,11 +8276,15 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S0264275126010504?dgcid=rss_sd_all",
       "authors": "Laura Minskere, Diana Kalnina, Jelena Salkovska, Anda Batraga",
-      "category_primary": null,
+      "category_primary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana",
+        "color": "#8A704E"
+      },
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Urban participation governance stakeholder groups",
       "year": 2026,
       "volume": "180"
     },
@@ -8208,11 +8331,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S0301479726029257?dgcid=rss_sd_all",
       "authors": "Qinghe Zhao, Yapeng Ding, Di Wu, Yuanyuan Ma, Yifan Yang, Letian Sun, Shengyan Ding",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "AGU",
+        "name": "Agua, suelo e hidrología urbana",
+        "color": "#397A91"
+      },
+      "category_secondary": {
+        "code": "RES",
+        "name": "Restauración y manejo ecológico"
+      },
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Floodplain soil, Yellow River dam",
+      "classification_note": "Floodplain soil response to dam regulation",
       "year": 2026,
       "volume": "420"
     },
@@ -8251,8 +8383,7 @@
       "category_primary": null,
       "category_secondary": null,
       "tags": [
-        "Europa",
-        "ciudad"
+        "Europa"
       ],
       "summary_es": null,
       "classification_note": "Función residencial distritos alta altura CBDs europeos",
@@ -8304,7 +8435,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Descarbonización residencial incertidumbre política",
+      "classification_note": "Residential decarbonization policy uncertainty Monte Carlo",
       "year": 2026,
       "volume": "153"
     },
@@ -8409,11 +8540,11 @@
       },
       "category_secondary": null,
       "tags": [
-        "Europa",
-        "ciudad"
+        "ciudad",
+        "Europa"
       ],
       "summary_es": null,
-      "classification_note": "Equipos transición municipal net-zero ciudades misión europeas",
+      "classification_note": "Equipos transición municipal cero neto ciudades europeas",
       "year": 2026,
       "volume": "180"
     },
@@ -8532,7 +8663,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Environmental carrying capacity, general",
+      "classification_note": "Nonlinear drivers of resources and environmental carrying capacity",
       "year": 2026,
       "volume": "420"
     },
@@ -8608,11 +8739,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S0264275126010644?dgcid=rss_sd_all",
       "authors": "Li Deng, Yang Song, Galen Newman, Chanam Lee",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental",
+        "color": "#8A6F8A"
+      },
+      "category_secondary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Healthy mobility campus mobile phone data",
       "year": 2026,
       "volume": "180"
     },
@@ -8633,16 +8771,13 @@
         "name": "Planificación, gobernanza y gestión urbana",
         "color": "#8A704E"
       },
-      "category_secondary": {
-        "code": "RES",
-        "name": "Restauración y manejo ecológico"
-      },
+      "category_secondary": null,
       "tags": [
-        "restauracion_ecologica",
+        "teoría",
         "ciudad"
       ],
       "summary_es": null,
-      "classification_note": "Marco analítico territorios periurbanos productivos alimentos",
+      "classification_note": "Marco analítico territorios periurbanos productivos",
       "year": 2026,
       "volume": "180"
     },
@@ -8658,21 +8793,11 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S0301479726028707?dgcid=rss_sd_all",
       "authors": "Charles A. Mullen, Helen Ngo, Pia von Barby, Rebecca Popowsky, Wade P. Heller, Richard Roark",
-      "category_primary": {
-        "code": "VEG",
-        "name": "Vegetación y arbolado urbano",
-        "color": "#3F7C6B"
-      },
-      "category_secondary": {
-        "code": "RES",
-        "name": "Restauración y manejo ecológico"
-      },
-      "tags": [
-        "ciudad",
-        "experimento"
-      ],
+      "category_primary": null,
+      "category_secondary": null,
+      "tags": [],
       "summary_es": null,
-      "classification_note": "Urban wood waste biochar, plant growth",
+      "classification_note": "Agricultural watershed, nutrient export",
       "year": 2026,
       "volume": "420"
     },
@@ -8688,11 +8813,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S0301479726029518?dgcid=rss_sd_all",
       "authors": "Md. Bodrud-Doza, Wanhong Yang, Yongbo Liu, Ram Yerubandi, Hui Shao, Prasad Daggupati, Zhiqiang Yu, Uttam Ghimire, Ben DeVries, Evan D.G. Fraser",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "AGU",
+        "name": "Agua, suelo e hidrología urbana",
+        "color": "#397A91"
+      },
+      "category_secondary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Agricultural watershed, nutrient export",
+      "classification_note": "Nutrient export modeling in agricultural watershed",
       "year": 2026,
       "volume": "420"
     },
@@ -8712,7 +8844,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Textile wastewater segregation",
+      "classification_note": "Textile wastewater, industrial process",
       "year": 2026,
       "volume": "420"
     },
@@ -8810,15 +8942,16 @@
         "color": "#4D7880"
       },
       "category_secondary": {
-        "code": "AGU",
-        "name": "Agua, suelo e hidrología urbana"
+        "code": "RES",
+        "name": "Restauración y manejo ecológico"
       },
       "tags": [
+        "modelacion",
         "ciudad",
-        "modelacion"
+        "restauracion_ecologica"
       ],
       "summary_es": null,
-      "classification_note": "Urban flood NBS, multicriteria model",
+      "classification_note": "Prioritizing nature-based solutions for urban flood mitigation",
       "year": 2026,
       "volume": "420"
     },
@@ -8890,7 +9023,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Polystyrene pyrolysis, waste tech",
+      "classification_note": "Polystyrene pyrolysis from micro to pilot scale, product evolution",
       "year": 2026,
       "volume": "420"
     },
@@ -8970,7 +9103,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Cambio urbano post-COVID, enfoque general",
+      "classification_note": "Urban change COVID pandemic polycrisis",
       "year": 2026,
       "volume": "180"
     },
@@ -8986,11 +9119,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010255?dgcid=rss_sd_all",
       "authors": "Wanyu Che, Liang Chen",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental",
+        "color": "#8A6F8A"
+      },
+      "category_secondary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Heat risk delivery work equity governance review",
       "year": 2026,
       "volume": "153"
     },
@@ -9085,8 +9225,7 @@
       "category_primary": null,
       "category_secondary": null,
       "tags": [
-        "Asia",
-        "ciudad"
+        "Asia"
       ],
       "summary_es": null,
       "classification_note": "Marca lugar y gobernanza zonas publicidad Corea",
@@ -9182,7 +9321,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Biotrickling filters, wastewater tech",
+      "classification_note": "Biotrickling filters, chlorobenzene",
       "year": 2026,
       "volume": "420"
     },
@@ -9207,10 +9346,7 @@
         "code": "INF",
         "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
       },
-      "tags": [
-        "ciudad",
-        "observacion_de_campo"
-      ],
+      "tags": [],
       "summary_es": null,
       "classification_note": "Urban park soundscape, older people",
       "year": 2026,
@@ -9248,11 +9384,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010474?dgcid=rss_sd_all",
       "authors": "Fahad Iqbal, Shayan Mirzabeigi",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
+      "category_secondary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Pedestrian thermal comfort autonomous vehicle",
       "year": 2026,
       "volume": "153"
     },
@@ -9271,8 +9414,7 @@
       "category_primary": null,
       "category_secondary": null,
       "tags": [
-        "Asia",
-        "ciudad"
+        "Asia"
       ],
       "summary_es": null,
       "classification_note": "Derechos peatones y vehículos autónomos China",
@@ -9372,7 +9514,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Sistemas de almacenamiento energético, no ecología urbana",
+      "classification_note": "Battery-ice energy storage optimization, not urban ecology focus",
       "year": 2026,
       "volume": "153"
     },
@@ -9427,11 +9569,9 @@
         "code": "AGU",
         "name": "Agua, suelo e hidrología urbana"
       },
-      "tags": [
-        "revision_sistematica"
-      ],
+      "tags": [],
       "summary_es": null,
-      "classification_note": "Open-graded asphalt stormwater review",
+      "classification_note": "Open-graded asphalt, stormwater management",
       "year": 2026,
       "volume": "420"
     },
@@ -9480,7 +9620,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Biomass valorization, no urban context",
+      "classification_note": "Date-pit lignocellulosic fractions valorization, not urban",
       "year": 2026,
       "volume": "420"
     },
@@ -9522,8 +9662,8 @@
         "color": "#8A704E"
       },
       "category_secondary": {
-        "code": "SER",
-        "name": "Servicios ecosistémicos"
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental"
       },
       "tags": [
         "modelacion",
@@ -9598,11 +9738,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010358?dgcid=rss_sd_all",
       "authors": "Yuwei Shan, Fei Yu, Tianzheng Ma, Cheng-Chen Chen, Guang Chen",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
+      "category_secondary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Grey-green morphology land surface temperature ML",
       "year": 2026,
       "volume": "153"
     },
@@ -9727,11 +9874,12 @@
         "name": "Planificación, gobernanza y gestión urbana"
       },
       "tags": [
-        "modelacion",
-        "ciudad"
+        "SIG",
+        "ciudad",
+        "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Visibilidad vecinal en registros servicios agua Estambul",
+      "classification_note": "Visibilidad vecinal registros servicios agua Estambul",
       "year": 2026,
       "volume": "180"
     },
@@ -9753,12 +9901,13 @@
         "color": "#4D7880"
       },
       "category_secondary": {
-        "code": "VEG",
-        "name": "Vegetación y arbolado urbano"
+        "code": "PAI",
+        "name": "Ecología del paisaje y conectividad"
       },
       "tags": [
         "barrio",
-        "ciudad"
+        "ciudad",
+        "conectividad_ecologica"
       ],
       "summary_es": null,
       "classification_note": "Efectos vecinales iniciativas reverdecimiento urbano",
@@ -9838,11 +9987,17 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010346?dgcid=rss_sd_all",
       "authors": "Zijin Zhou, Esther H.K. Yung, Lingfang Shao, Wen Wu, Zhechen Zhou",
-      "category_primary": null,
+      "category_primary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental",
+        "color": "#8A6F8A"
+      },
       "category_secondary": null,
-      "tags": [],
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Healthcare accessibility equity Hong Kong transit",
       "year": 2026,
       "volume": "153"
     },
@@ -9889,11 +10044,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010541?dgcid=rss_sd_all",
       "authors": "Justin KINDA, Adama KEKELE, Yélézouomin Stéphane Corentin SOME",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "AGU",
+        "name": "Agua, suelo e hidrología urbana",
+        "color": "#397A91"
+      },
+      "category_secondary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
+      },
+      "tags": [
+        "Africa"
+      ],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Flood susceptibility Sahelian cities multimodal ML",
       "year": 2026,
       "volume": "153"
     },
@@ -9989,11 +10153,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010553?dgcid=rss_sd_all",
       "authors": "Shuyan Zhu, Chenlong Ma, Junsong Wang, Yanbo Wang, Qinglin Meng, Mingjie Wang",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
+      "category_secondary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
+      },
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Morphology building energy heat island China",
       "year": 2026
     },
     {
@@ -10008,11 +10181,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010267?dgcid=rss_sd_all",
       "authors": "Xiao Wang, Hauke Sattler, Stefan Norra",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
+      "category_secondary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
+      },
+      "tags": [
+        "Europa"
+      ],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Heat exposure thermal comfort historic European city",
       "year": 2026,
       "volume": "153"
     },
@@ -10132,9 +10314,11 @@
       "authors": "Yiqun Li, Lixin Tian",
       "category_primary": null,
       "category_secondary": null,
-      "tags": [],
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Emisiones carbono neutralidad Nanjing",
+      "classification_note": "Carbon emissions carbon neutrality Nanjing dynamical",
       "year": 2026,
       "volume": "153"
     },
@@ -10204,7 +10388,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Soil nitrogen freeze-thaw saline-alkali",
+      "classification_note": "Soil nitrogen transformation under saline-alkali freeze-thaw conditions",
       "year": 2026,
       "volume": "420"
     },
@@ -10307,7 +10491,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Copper supply chain risk, emerging economies",
+      "classification_note": "Copper supply chain, material flow",
       "year": 2026,
       "volume": "420"
     },
@@ -10438,20 +10622,21 @@
       "url": "https://www.sciencedirect.com/science/article/pii/S0301479726029713?dgcid=rss_sd_all",
       "authors": "Jiayue Zhang, Kang Zhou, Yanwanjing Liu",
       "category_primary": {
-        "code": "INF",
-        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza",
-        "color": "#4D7880"
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana",
+        "color": "#8A704E"
       },
       "category_secondary": {
-        "code": "PAI",
-        "name": "Ecología del paisaje y conectividad"
+        "code": "INF",
+        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
       },
       "tags": [
         "SIG",
+        "ciudad",
         "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Closed landfills mapping urban encroachment China",
+      "classification_note": "Mapping closed landfills in China: urban encroachment and waste-to-energy",
       "year": 2026,
       "volume": "420"
     },
@@ -10487,11 +10672,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S0301479726028963?dgcid=rss_sd_all",
       "authors": "Usman Farooq",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos",
+        "color": "#6B7180"
+      },
+      "category_secondary": {
+        "code": "AGU",
+        "name": "Agua, suelo e hidrología urbana"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Water pollution control, ML methods",
+      "classification_note": "ML for oxidation processes, water pollution",
       "year": 2026,
       "volume": "420"
     },
@@ -10566,11 +10758,17 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S0301479726029506?dgcid=rss_sd_all",
       "authors": "Chengyu Liu, Jun Yang, Zhe Li, Yuyu Zhou, Yuqing Zhang, Tianyu Shen, Yongcan Ping, Baojie He, Xiangming Xiao",
-      "category_primary": null,
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
       "category_secondary": null,
-      "tags": [],
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Heat adaptation pressure, China",
+      "classification_note": "Heat adaptation pressure in China",
       "year": 2026,
       "volume": "420"
     },
@@ -10625,11 +10823,9 @@
         "code": "BIO",
         "name": "Biodiversidad y conservación"
       },
-      "tags": [
-        "restauracion_ecologica"
-      ],
+      "tags": [],
       "summary_es": null,
-      "classification_note": "Mangrove restoration carbon recovery",
+      "classification_note": "Mangrove restoration, carbon recovery",
       "year": 2026,
       "volume": "420"
     },
@@ -10744,9 +10940,9 @@
         "name": "Salud y bienestar socioambiental"
       },
       "tags": [
-        "Asia",
+        "observacion_de_campo",
         "ciudad",
-        "observacion_de_campo"
+        "Asia"
       ],
       "summary_es": null,
       "classification_note": "Vulnerabilidad climática asentamientos informales Pakistán",
@@ -10769,7 +10965,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Algal lipidomics, not urban",
+      "classification_note": "Algal lipidomics, ecotoxicology",
       "year": 2026,
       "volume": "420"
     },
@@ -10789,7 +10985,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Algal organic matter, lab study",
+      "classification_note": "Algal organic matter, light quality",
       "year": 2026,
       "volume": "420"
     },
@@ -10805,11 +11001,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S221067072601053X?dgcid=rss_sd_all",
       "authors": "Zejia Zhao, Changqing Yang, Liya Fan, Yun Hu",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "AGU",
+        "name": "Agua, suelo e hidrología urbana",
+        "color": "#397A91"
+      },
+      "category_secondary": {
+        "code": "INF",
+        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
+      },
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Life-cycle carbon low-impact development sponge",
       "year": 2026,
       "volume": "153"
     },
@@ -10829,7 +11034,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Phosphate mining leaching simulation",
+      "classification_note": "Phosphate mining, leaching simulation",
       "year": 2026,
       "volume": "420"
     },
@@ -10868,11 +11073,10 @@
       "category_primary": null,
       "category_secondary": null,
       "tags": [
-        "Europa",
-        "ciudad"
+        "Europa"
       ],
       "summary_es": null,
-      "classification_note": "Perfiles latentes movilidad aficionados fútbol eventos grandes Múnich",
+      "classification_note": "Perfiles movilidad latentes aficionados fútbol Múnich",
       "year": 2026,
       "volume": "180"
     },
@@ -10892,7 +11096,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Teoría renta suelo, no ecología urbana",
+      "classification_note": "Land rent theories urban production",
       "year": 2026,
       "volume": "180"
     },
@@ -10931,8 +11135,7 @@
       "category_primary": null,
       "category_secondary": null,
       "tags": [
-        "Europa",
-        "ciudad"
+        "Europa"
       ],
       "summary_es": null,
       "classification_note": "Accesibilidad ciudad X-minutos y comportamiento viaje Múnich",
@@ -11459,11 +11662,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010449?dgcid=rss_sd_all",
       "authors": "Guanqun Wang, Jingru Li, Xing Jin, Da Yan, Jingjing An, Xin Zhou",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
+      "category_secondary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Thermal environment types historical urban ML",
       "year": 2026,
       "volume": "153"
     },
@@ -11648,12 +11858,12 @@
         "name": "Biodiversidad y conservación"
       },
       "tags": [
-        "Asia",
         "ciudad",
-        "comparacion_entre_ciudades"
+        "Asia",
+        "conectividad_ecologica"
       ],
       "summary_es": null,
-      "classification_note": "Expansión espacial ciudades oasis y calidad hábitat",
+      "classification_note": "Expansión espacial ciudades oasis y calidad hábitats",
       "year": 2026,
       "volume": "180"
     },
@@ -11770,11 +11980,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010164?dgcid=rss_sd_all",
       "authors": "Mingxiao Han, Zhen Si, Huixin Cheng",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "INF",
+        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza",
+        "color": "#4D7880"
+      },
+      "category_secondary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Ventilation connectivity cooling blue-green spaces",
       "year": 2026,
       "volume": "153"
     },
@@ -11794,7 +12011,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Bioreactors, wastewater treatment focus",
+      "classification_note": "High-rate anaerobic bioreactors for resource recovery, wastewater",
       "year": 2026,
       "volume": "420"
     },
@@ -11996,7 +12213,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Virtual fencing, grazing, upland commons",
+      "classification_note": "Virtual fencing for grazing practices",
       "year": 2026
     },
     {
@@ -12162,11 +12379,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010644?dgcid=rss_sd_all",
       "authors": "Tongtong Li, Xin Fu, Yongkang Sun, Jiarong Zhu, Zhaowei Tang, Xinhao Wang",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "INF",
+        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza",
+        "color": "#4D7880"
+      },
+      "category_secondary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico"
+      },
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Green infrastructure cooling optimization Xian",
       "year": 2026
     },
     {
@@ -12221,7 +12447,7 @@
         "ciudad"
       ],
       "summary_es": null,
-      "classification_note": "Marco datos abiertos predicción función urbana alta resolución",
+      "classification_note": "Marco open data predicción función urbana alta resolución",
       "year": 2026,
       "volume": "180"
     },
@@ -12289,11 +12515,10 @@
         "name": "Salud y bienestar socioambiental"
       },
       "tags": [
-        "ciudad",
         "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Urban heat vulnerability, Surabaya",
+      "classification_note": "Urban heat vulnerability in Surabaya",
       "year": 2026
     },
     {
@@ -12373,7 +12598,7 @@
         "Europa"
       ],
       "summary_es": null,
-      "classification_note": "Transformación gobernanza digital Varsovia silos datapolis",
+      "classification_note": "Transformación gobernanza digital Varsovia",
       "year": 2026,
       "volume": "180"
     },
@@ -12389,11 +12614,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S0264275126010735?dgcid=rss_sd_all",
       "authors": "Reza Askarizad, Mana Dastoum, Chiara Garau",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana",
+        "color": "#8A704E"
+      },
+      "category_secondary": {
+        "code": "INF",
+        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Governance framework leftover street spaces",
       "year": 2026,
       "volume": "180"
     },
@@ -12448,7 +12680,7 @@
         "ciudad"
       ],
       "summary_es": null,
-      "classification_note": "Teoría accesibilidad en investigación ciudad 15 minutos",
+      "classification_note": "Accesibilidad en investigación ciudad 15 minutos",
       "year": 2026,
       "volume": "180"
     },
@@ -12578,7 +12810,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Waste stabilization ponds, enzymatic",
+      "classification_note": "Waste stabilization ponds, treatment focus",
       "year": 2026,
       "volume": "420"
     },
@@ -12625,11 +12857,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010322?dgcid=rss_sd_all",
       "authors": "Chao Li, Shunsuke Managi",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental",
+        "color": "#8A6F8A"
+      },
+      "category_secondary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico"
+      },
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Emergency cooling older residents earthquake Kumamoto",
       "year": 2026,
       "volume": "153"
     },
@@ -12733,11 +12974,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010504?dgcid=rss_sd_all",
       "authors": "Yumeng Gu, Miaomiao Wei, Chao Wang, Lin Wang, Yingze Tian, Xin Li",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental",
+        "color": "#8A6F8A"
+      },
+      "category_secondary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Temperature-attributable death burden stroke climate",
       "year": 2026,
       "volume": "153"
     },
@@ -12796,11 +13044,10 @@
       "category_primary": null,
       "category_secondary": null,
       "tags": [
-        "Asia",
-        "ciudad"
+        "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Exclusión movilidad urbana personas movilidad reducida Ankara",
+      "classification_note": "Exclusión movilidad personas movilidad reducida Ankara",
       "year": 2026,
       "volume": "180"
     },
@@ -12847,11 +13094,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S0301479726029178?dgcid=rss_sd_all",
       "authors": "Jan Bocianowski, Agnieszka Leśniewska-Bocianowska",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "BIO",
+        "name": "Biodiversidad y conservación",
+        "color": "#2F6B4F"
+      },
+      "category_secondary": {
+        "code": "RES",
+        "name": "Restauración y manejo ecológico"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Forest monocultures, climate change",
+      "classification_note": "Forest monocultures, biodiversity, climate",
       "year": 2026,
       "volume": "420"
     },
@@ -12871,7 +13125,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Lake biomanipulation, eutrophic",
+      "classification_note": "Lake biomanipulation, eutrophic lakes",
       "year": 2026,
       "volume": "420"
     },
@@ -12975,11 +13229,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010292?dgcid=rss_sd_all",
       "authors": "Hongyi Mao, Hejiang Sun, Shanshan Shi, Junjie Liu, Mingyao Yao",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
+      "category_secondary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
+      },
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Window opening probability China SSP scenarios",
       "year": 2026,
       "volume": "153"
     },
@@ -12995,11 +13258,15 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010401?dgcid=rss_sd_all",
       "authors": "Havva Elmali, Hyunseong Yun, Seung-Nam Kim",
-      "category_primary": null,
+      "category_primary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos",
+        "color": "#6B7180"
+      },
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Building electricity consumption mobile data XGBoost",
       "year": 2026,
       "volume": "153"
     },
@@ -13079,7 +13346,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Environmental RNA industrial site risk",
+      "classification_note": "Environmental RNA profiling at co-contaminated chemical industrial site",
       "year": 2026,
       "volume": "420"
     },
@@ -13119,7 +13386,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Uso smartphone entretenimiento y segregación espacio actividad",
+      "classification_note": "Uso smartphone entretenimiento y segregación espacio-actividad",
       "year": 2026,
       "volume": "180"
     },
@@ -13198,7 +13465,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Electron beam NOx/SO2 removal",
+      "classification_note": "Electron beam, NOx/SO2 removal",
       "year": 2026,
       "volume": "420"
     },
@@ -13218,7 +13485,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Biosolids management, volatile emissions",
+      "classification_note": "Biosolids management, emissions",
       "year": 2026,
       "volume": "420"
     },
@@ -13269,7 +13536,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Bioplastic biodegradation kinetics",
+      "classification_note": "Biodegradation kinetics, plastic blends",
       "year": 2026,
       "volume": "420"
     },
@@ -13288,11 +13555,10 @@
       "category_primary": null,
       "category_secondary": null,
       "tags": [
-        "LatAm",
-        "ciudad"
+        "LatAm"
       ],
       "summary_es": null,
-      "classification_note": "Calidad educativa y desarrollo ciudad inteligente Brasil",
+      "classification_note": "Calidad educativa y ciudad inteligente Brasil",
       "year": 2026,
       "volume": "180"
     },
@@ -13576,8 +13842,7 @@
       "category_primary": null,
       "category_secondary": null,
       "tags": [
-        "Asia",
-        "ciudad"
+        "Asia"
       ],
       "summary_es": null,
       "classification_note": "Inseguridad habitacional en Corea del Sur",
@@ -13656,11 +13921,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010309?dgcid=rss_sd_all",
       "authors": "Ke Li, Jiayi Jin, Jingyuan Shao, Wei Xu, Haitao Wang, Qian Ji",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
+      "category_secondary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
+      },
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Diurnal causal effects building landscape LST Yangtze",
       "year": 2026,
       "volume": "153"
     },
@@ -13911,8 +14185,7 @@
       "category_primary": null,
       "category_secondary": null,
       "tags": [
-        "Asia",
-        "ciudad"
+        "Asia"
       ],
       "summary_es": null,
       "classification_note": "Eliminación ilegal residuos construcción Hong Kong",
@@ -13978,11 +14251,17 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S0301479726029373?dgcid=rss_sd_all",
       "authors": "Zhibin He, Yongzhen Wang, Jing Fang, Xiuzhen Zhao, Xinglong Bai, Xudong Jiao, Jiliang Liu",
-      "category_primary": null,
+      "category_primary": {
+        "code": "FAU",
+        "name": "Fauna urbana",
+        "color": "#587A3E"
+      },
       "category_secondary": null,
-      "tags": [],
+      "tags": [
+        "insectos"
+      ],
       "summary_es": null,
-      "classification_note": "Desert PV, ground beetles Tengger",
+      "classification_note": "Ground beetles, desert photovoltaic",
       "year": 2026,
       "volume": "420"
     },
@@ -14000,9 +14279,11 @@
       "authors": "Non Phichetkunbodee, Damrongsak Rinchumphu, Ying-Chieh Chan",
       "category_primary": null,
       "category_secondary": null,
-      "tags": [],
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Potencial energía solar morfología urbana Taipei",
+      "classification_note": "Urban morphology solar energy potential Taipei",
       "year": 2026,
       "volume": "153"
     },
@@ -14060,11 +14341,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S0301479726029579?dgcid=rss_sd_all",
       "authors": "Yanbo Zhao, Junjian Fan, Guangju Zhao, Junfeng Gao, Xiaobian Wu, Peng Tian, Bo Bi, Ren Geng, Zhuoyuan Song",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "AGU",
+        "name": "Agua, suelo e hidrología urbana",
+        "color": "#397A91"
+      },
+      "category_secondary": {
+        "code": "PAI",
+        "name": "Ecología del paisaje y conectividad"
+      },
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Polders, hydrological connectivity China",
+      "classification_note": "Hydrological connectivity in Chinese lake region",
       "year": 2026,
       "volume": "420"
     },
@@ -14102,9 +14392,11 @@
       "authors": "Shouxin Zhang, Meiping Wang, Dongzhi Guan, Yufeng Xia, Jiecong Hu",
       "category_primary": null,
       "category_secondary": null,
-      "tags": [],
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Emisiones carbono sector construcción China",
+      "classification_note": "Carbon emission pathways building sector China",
       "year": 2026,
       "volume": "153"
     },
@@ -14156,15 +14448,16 @@
         "color": "#6B7180"
       },
       "category_secondary": {
-        "code": "CLI",
-        "name": "Clima urbano y confort térmico"
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana"
       },
       "tags": [
         "modelacion",
-        "barrio"
+        "barrio",
+        "ciudad"
       ],
       "summary_es": null,
-      "classification_note": "Asociaciones espaciales uso energía edificios escala vecinal",
+      "classification_note": "Asociaciones espaciales uso energía edificios públicos",
       "year": 2026,
       "volume": "180"
     },
@@ -14184,7 +14477,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Agricultural water filtration, DON",
+      "classification_note": "Water filtration, agricultural BMPs",
       "year": 2026,
       "volume": "420"
     },
@@ -14200,11 +14493,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010486?dgcid=rss_sd_all",
       "authors": "Pixin Gong, Li Lan, Wentao Wu, Dong Li, Qi Liu, Ruiqi Guo, Yanbing Lin, Hui Xu, Zisheng Huang, Ang Li",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
+      "category_secondary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Nocturnal heat burden older adults inequality",
       "year": 2026,
       "volume": "153"
     },
@@ -14223,11 +14523,10 @@
       "category_primary": null,
       "category_secondary": null,
       "tags": [
-        "Asia",
-        "ciudad"
+        "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Seguridad multitudes en nodos transporte patrimonio India",
+      "classification_note": "Seguridad multitudes nodos transporte peregrinación India",
       "year": 2026,
       "volume": "180"
     },
@@ -14249,13 +14548,10 @@
         "color": "#397A91"
       },
       "category_secondary": {
-        "code": "VEG",
-        "name": "Vegetación y arbolado urbano"
+        "code": "PAI",
+        "name": "Ecología del paisaje y conectividad"
       },
-      "tags": [
-        "ciudad",
-        "Asia"
-      ],
+      "tags": [],
       "summary_es": null,
       "classification_note": "Urbanizing region, soil carbon, vegetation",
       "year": 2026,
@@ -14337,7 +14633,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Corrigendum wastewater eDNA sewer corrosion",
+      "classification_note": "No es artículo de investigación; requiere revisión manual",
       "year": 2026,
       "volume": "420"
     },
@@ -14437,7 +14733,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Corrigendum water footprint Türkiye",
+      "classification_note": "No es artículo de investigación; requiere revisión manual",
       "year": 2026,
       "volume": "420"
     },
@@ -14457,7 +14753,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Control de semáforos y movilidad, fuera de taxonomía",
+      "classification_note": "Traffic signal control optimization, not urban ecology focus",
       "year": 2026,
       "volume": "153"
     },
@@ -14632,7 +14928,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Waste incinerator CO emissions, ML",
+      "classification_note": "Waste incinerator, CO emissions",
       "year": 2026,
       "volume": "420"
     },
@@ -14658,11 +14954,10 @@
         "name": "Planificación, gobernanza y gestión urbana"
       },
       "tags": [
-        "ciudad",
         "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Urban water sustainability, Yellow River",
+      "classification_note": "Urban water sustainability in Yellow River",
       "year": 2026
     },
     {
@@ -14711,7 +15006,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Modelos dispersión emisiones fundición aluminio",
+      "classification_note": "AERMOD CALPUFF aluminum smelter emissions fjord",
       "year": 2026,
       "volume": "153"
     },
@@ -14761,7 +15056,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Coal slag electrocatalyst hydrogen evolution",
+      "classification_note": "Coal gasification slag-derived electrocatalysts for hydrogen evolution",
       "year": 2026,
       "volume": "420"
     },
@@ -14937,11 +15232,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S0301479726029129?dgcid=rss_sd_all",
       "authors": "Paweł Marcinkowski, Adam Kiczko, Tomasz Okruszko",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "AGU",
+        "name": "Agua, suelo e hidrología urbana",
+        "color": "#397A91"
+      },
+      "category_secondary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
+      },
+      "tags": [
+        "Europa"
+      ],
       "summary_es": null,
-      "classification_note": "Floodplain wetlands, Poland, modelling",
+      "classification_note": "Floodplain wetlands modeling in Poland",
       "year": 2026,
       "volume": "420"
     },
@@ -15111,7 +15415,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Carbon emissions, trade networks",
+      "classification_note": "Carbon emissions from interprovincial trade",
       "year": 2026,
       "volume": "420"
     },
@@ -15151,7 +15455,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Hurricane destination choice mobility data",
       "year": 2026,
       "volume": "153"
     },
@@ -15167,11 +15471,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010334?dgcid=rss_sd_all",
       "authors": "Bo Lu, Yibao Wang, Dongqi Gao",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "AGU",
+        "name": "Agua, suelo e hidrología urbana",
+        "color": "#397A91"
+      },
+      "category_secondary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana"
+      },
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Smart city flood resilience China pilot policy",
       "year": 2026,
       "volume": "153"
     },
@@ -15187,11 +15500,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S0264275126010516?dgcid=rss_sd_all",
       "authors": "Aldo Moccia, Carlos Alonso-Montolio, Helena Coch",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "INF",
+        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza",
+        "color": "#4D7880"
+      },
+      "category_secondary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico"
+      },
+      "tags": [
+        "Europa"
+      ],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Barcelona climate shelters adaptation network",
       "year": 2026,
       "volume": "180"
     },
@@ -15299,7 +15621,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Biochar slow-release fertilizer transition",
+      "classification_note": "Biochar-enabled slow-release fertilizers, agricultural focus",
       "year": 2026,
       "volume": "420"
     },
@@ -15480,11 +15802,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010656?dgcid=rss_sd_all",
       "authors": "Gigih R. Setyantho, Jee Heon Rhee, Steve H.L. Yim, Yeonsook Heo",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
+      "category_secondary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Urban morphology wind speed hybrid model",
       "year": 2026
     },
     {
@@ -15648,11 +15977,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010632?dgcid=rss_sd_all",
       "authors": "Xinying Wang, Huiran Han, Chengfeng Yang, Jingjing Tang, Shanju Bao",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental",
+        "color": "#8A6F8A"
+      },
+      "category_secondary": {
+        "code": "INF",
+        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Blue-green exposure mental health park",
       "year": 2026
     },
     {
@@ -15697,11 +16033,18 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010462?dgcid=rss_sd_all",
       "authors": "Luisa Velasquez-Camacho, Natalie S. van Doorn, Lara A. Roman, Iryna Dronova, Kirsten Schwarz, Jared Sisneroz, Elizabeth Riedman, Levon M. Bigelow, Ariane Middel, Muhammad Abdullah, Alessandro Ossola",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
+      "category_secondary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Heat stress metrics childrens outdoor spaces",
       "year": 2026,
       "volume": "153"
     },
@@ -15748,9 +16091,11 @@
       "authors": "Matthias Brüning, Mohamed Abouelela, Konstantin Krauss, Aoyong Li",
       "category_primary": null,
       "category_secondary": null,
-      "tags": [],
+      "tags": [
+        "Europa"
+      ],
       "summary_es": null,
-      "classification_note": "Patinetes eléctricos compartidos ciudades alemanas",
+      "classification_note": "Shared e-scooter fleets German cities latent demand",
       "year": 2026,
       "volume": "153"
     },
@@ -15770,7 +16115,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Equilibrio empleos-vivienda asequible desplazamientos sostenibles",
+      "classification_note": "Equilibrio empleos-vivienda asequible desplazamientos",
       "year": 2026,
       "volume": "180"
     },
@@ -16041,7 +16386,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Alpine grassland biochar, yak dung",
+      "classification_note": "Alpine grasslands, biochar application",
       "year": 2026,
       "volume": "420"
     },
@@ -16123,12 +16468,10 @@
         "name": "Salud y bienestar socioambiental"
       },
       "tags": [
-        "ciudad",
-        "modelacion",
         "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Desigualdad de carga térmica en ciudades chinas",
+      "classification_note": "Spatial inequality of heat burden in Chinese cities using PET framework",
       "year": 2026,
       "volume": "153"
     },
@@ -16204,11 +16547,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S221067072601036X?dgcid=rss_sd_all",
       "authors": "Syeda Nazneen Zahara, Udaya Kumara K N",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
+      "category_secondary": {
+        "code": "INF",
+        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
+      },
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Urban heat island mitigation Bengaluru AI-GIS-MCDM",
       "year": 2026,
       "volume": "153"
     },
@@ -16367,7 +16719,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Rice-crayfish farming, protists",
+      "classification_note": "Rice-crayfish farming, protistan networks",
       "year": 2026,
       "volume": "420"
     },
@@ -16387,7 +16739,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Agricultural methane emissions India",
+      "classification_note": "Agricultural dominance and methane emissions in India, national scale",
       "year": 2026,
       "volume": "420"
     },
@@ -16427,7 +16779,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Glucose oxidation, circular chemistry",
+      "classification_note": "Chemical oxidation, circular chemistry",
       "year": 2026,
       "volume": "420"
     },
@@ -16476,7 +16828,7 @@
         "revision_sistematica"
       ],
       "summary_es": null,
-      "classification_note": "Revisión alcance global vivienda asequible resiliencia urbana",
+      "classification_note": "Vivienda asequible como infraestructura resiliencia urbana",
       "year": 2026,
       "volume": "180"
     },
@@ -16512,6 +16864,25 @@
       "volume": "126"
     },
     {
+      "article_id": "art_dc8394739e485acf1789",
+      "title": "Adequate housing for key workers: How housing policies shape access in metropolitan Melbourne, Australia",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-12",
+      "publication_date": "2026-12-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S026427512601098X?dgcid=rss_sd_all",
+      "authors": "Maria Noriega Gomez, Xiao Ma, Chunyan Yang",
+      "category_primary": null,
+      "category_secondary": null,
+      "tags": [],
+      "summary_es": null,
+      "classification_note": "Housing policies for key workers Melbourne",
+      "year": 2026
+    },
+    {
       "article_id": "art_03e658089f31a63a4201",
       "title": "Accountability to God, We the People and local government activism in rural Shasta County, California",
       "journal": "Cities",
@@ -16545,9 +16916,11 @@
       "authors": "Nader Ghaemmaghami Noori, Sadigh Raissi, Farhad Hosseinzadeh Lotfi, Ali Shahabi",
       "category_primary": null,
       "category_secondary": null,
-      "tags": [],
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Sustainable urban mobility Tehran SD-ABM-ML",
       "year": 2026,
       "volume": "153"
     },
@@ -16617,7 +16990,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Airborne infection risk, indoor",
+      "classification_note": "Airborne infection risk framework",
       "year": 2026
     },
     {
@@ -16788,7 +17161,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Riesgo operacional UAM estelas edificios",
+      "classification_note": "UAM vehicles urban building wakes wind tunnel",
       "year": 2026,
       "volume": "153"
     },
@@ -16804,11 +17177,22 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S026427512600990X?dgcid=rss_sd_all",
       "authors": "Yuming Zhu, Tao Hu, Xiaoyu Li, Dahao Zhang, Jian Peng",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos",
+        "color": "#6B7180"
+      },
+      "category_secondary": {
+        "code": "PAI",
+        "name": "Ecología del paisaje y conectividad"
+      },
+      "tags": [
+        "teledeteccion",
+        "modelacion",
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "classification_note": "Deep learning para identificar franja urbano-rural en China",
       "year": 2026,
       "volume": "180"
     },
@@ -16828,7 +17212,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Amyloid fibril heavy metal removal review",
+      "classification_note": "Amyloid fibril materials for heavy metal removal from water, review",
       "year": 2026,
       "volume": "420"
     },
@@ -16844,11 +17228,20 @@
       "doi": "10.1002/pan3.70496",
       "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1002/pan3.70496?af=R",
       "authors": "Malena Villarruel‐Parma; Matias Wajner; Daniela Tamburini; Jessica Manzano‐García; Julia Astegiano; Fernando Zamudio",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental",
+        "color": "#8A6F8A"
+      },
+      "category_secondary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana"
+      },
+      "tags": [
+        "LatAm"
+      ],
       "summary_es": null,
-      "classification_note": "Ethnobiological networks, Argentina",
+      "classification_note": "Human-nature relationships in Argentina",
       "year": 2026
     },
     {
@@ -16863,11 +17256,18 @@
       "doi": "10.1002/pan3.70495",
       "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1002/pan3.70495?af=R",
       "authors": "Elizabeth Damoah; Lin Crase; Jeff Connor; Anne Poelina",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental",
+        "color": "#8A6F8A"
+      },
+      "category_secondary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Indigenous well-being, Australia",
+      "classification_note": "Indigenous well-being assessments Australia",
       "year": 2026
     },
     {
@@ -16888,15 +17288,15 @@
         "color": "#8A684F"
       },
       "category_secondary": {
-        "code": "PLA",
-        "name": "Planificación, gobernanza y gestión urbana"
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
       },
       "tags": [
         "Europa",
         "revision_sistematica"
       ],
       "summary_es": null,
-      "classification_note": "European rewilding conflicts, review",
+      "classification_note": "European rewilding conflicts review",
       "year": 2026
     },
     {
@@ -16911,11 +17311,15 @@
       "doi": "10.1002/pan3.70490",
       "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1002/pan3.70490?af=R",
       "authors": "Gennadi Lessin; Kevin J. Flynn",
-      "category_primary": null,
+      "category_primary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos",
+        "color": "#6B7180"
+      },
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Ocean literacy, ecosystem modelling",
+      "classification_note": "Ecosystem modelling for ocean literacy",
       "year": 2026
     },
     {
@@ -16930,11 +17334,17 @@
       "doi": "10.1002/pan3.70498",
       "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1002/pan3.70498?af=R",
       "authors": "Jill M. Furgurson; Jason A. Delborne",
-      "category_primary": null,
+      "category_primary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana",
+        "color": "#8A704E"
+      },
       "category_secondary": null,
-      "tags": [],
+      "tags": [
+        "NorthAmerica"
+      ],
       "summary_es": null,
-      "classification_note": "Genetic biocontrol, Great Lakes",
+      "classification_note": "Tribal evaluation of genetic biocontrol",
       "year": 2026
     },
     {
@@ -16949,11 +17359,20 @@
       "doi": "10.1002/pan3.70476",
       "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1002/pan3.70476?af=R",
       "authors": "Godfred Amankwaa; Jolyon M. Medlock; Kayleigh M. Hansford; Lucy Gilbert; Bethan V. Purse; Festus A. Asaaga",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana",
+        "color": "#8A704E"
+      },
+      "category_secondary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental"
+      },
+      "tags": [
+        "Europa"
+      ],
       "summary_es": null,
-      "classification_note": "Tick narratives, UK policies",
+      "classification_note": "Tick risk perspectives in UK policies",
       "year": 2026
     },
     {
@@ -16968,11 +17387,15 @@
       "doi": "10.1002/pan3.70486",
       "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1002/pan3.70486?af=R",
       "authors": "Eliisa Malin; Toni Ryynänen",
-      "category_primary": null,
+      "category_primary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana",
+        "color": "#8A704E"
+      },
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Plant protection, farmers perceptions",
+      "classification_note": "Plant protection perceptions among farmers",
       "year": 2026
     },
     {
@@ -16987,11 +17410,18 @@
       "doi": "10.1002/pan3.70485",
       "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1002/pan3.70485?af=R",
       "authors": "Grace Grimes; L. Jen Shaffer; Josh Drew",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "SER",
+        "name": "Servicios ecosistémicos",
+        "color": "#397C78"
+      },
+      "category_secondary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Oyster services, stakeholder mapping",
+      "classification_note": "Stakeholder perceptions of oyster services",
       "year": 2026
     },
     {
@@ -17006,11 +17436,20 @@
       "doi": "10.1002/pan3.70482",
       "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1002/pan3.70482?af=R",
       "authors": "Rafid A. Shidqi; Yodhikson M. Bang; Edy Topan; Hollie Booth",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "FAU",
+        "name": "Fauna urbana",
+        "color": "#587A3E"
+      },
+      "category_secondary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental"
+      },
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Mobula rays, Indonesia, food security",
+      "classification_note": "Mobula rays in food security Indonesia",
       "year": 2026
     },
     {
@@ -17025,11 +17464,18 @@
       "doi": "10.1002/pan3.70459",
       "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1002/pan3.70459?af=R",
       "authors": "Valerie Berseth; Sugeet Miglani; Tom Chance; Adrian P. Spidle; Hannah L. Harrison",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "FAU",
+        "name": "Fauna urbana",
+        "color": "#587A3E"
+      },
+      "category_secondary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Salmon, Indigenous hatcheries",
+      "classification_note": "Indigenous hatchery salmon production",
       "year": 2026
     },
     {
@@ -17044,11 +17490,18 @@
       "doi": "10.1002/pan3.70493",
       "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1002/pan3.70493?af=R",
       "authors": "Oleksandr Karasov; Henrikki Tenkanen",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "SER",
+        "name": "Servicios ecosistémicos",
+        "color": "#397C78"
+      },
+      "category_secondary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Cultural ecosystem services metric",
+      "classification_note": "Personal time metric for cultural services",
       "year": 2026
     },
     {
@@ -17063,11 +17516,18 @@
       "doi": "10.1002/pan3.70492",
       "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1002/pan3.70492?af=R",
       "authors": "Mitchell C. Gibbs; Pauline M. Ross",
-      "category_primary": null,
-      "category_secondary": null,
+      "category_primary": {
+        "code": "RES",
+        "name": "Restauración y manejo ecológico",
+        "color": "#8A684F"
+      },
+      "category_secondary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana"
+      },
       "tags": [],
       "summary_es": null,
-      "classification_note": "Marine research, Australian First Nations",
+      "classification_note": "Marine research with Australian First Nations",
       "year": 2026
     },
     {
@@ -17082,11 +17542,20 @@
       "doi": "10.1002/pan3.70491",
       "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1002/pan3.70491?af=R",
       "authors": "Anna S. Brietzke; Diana Hummel; Deike U. Lüdtke",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana",
+        "color": "#8A704E"
+      },
+      "category_secondary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental"
+      },
+      "tags": [
+        "Europa"
+      ],
       "summary_es": null,
-      "classification_note": "Forest conflicts, Germany",
+      "classification_note": "Forest conflicts in German upland region",
       "year": 2026
     },
     {
@@ -17175,11 +17644,10 @@
         "name": "Restauración y manejo ecológico"
       },
       "tags": [
-        "LatAm",
-        "restauracion_ecologica"
+        "LatAm"
       ],
       "summary_es": null,
-      "classification_note": "Forest governance, Colombia, restoration",
+      "classification_note": "Forest governance in Guaviare Colombia",
       "year": 2026
     },
     {
@@ -17752,7 +18220,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Distribución de alimentos en ciudades inteligentes",
+      "classification_note": "Volunteer mobility for food distribution, not urban ecology focus",
       "year": 2026,
       "volume": "152"
     },
@@ -17884,16 +18352,14 @@
         "color": "#54718A"
       },
       "category_secondary": {
-        "code": "INF",
-        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
+        "code": "PAI",
+        "name": "Ecología del paisaje y conectividad"
       },
       "tags": [
-        "ciudad",
-        "modelacion",
         "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Corredores de ventilación urbana en región árida",
+      "classification_note": "Urban ventilation corridors for climate-adaptive planning in arid Shihezi",
       "year": 2026,
       "volume": "152"
     },
@@ -17972,19 +18438,20 @@
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726009674?dgcid=rss_sd_all",
       "authors": "Wang Pan, Wusihala Wusihala, Lingrui Li",
       "category_primary": {
-        "code": "CLI",
-        "name": "Clima urbano y confort térmico",
-        "color": "#54718A"
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana",
+        "color": "#8A704E"
       },
       "category_secondary": {
-        "code": "INF",
-        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
       },
       "tags": [
-        "modelacion"
+        "modelacion",
+        "ciudad"
       ],
       "summary_es": null,
-      "classification_note": "Urban form climate computational design workflow",
+      "classification_note": "Computational workflow for urban design linking form and climate",
       "year": 2026,
       "volume": "152"
     },
@@ -18220,10 +18687,11 @@
       },
       "tags": [
         "modelacion",
-        "teledeteccion"
+        "teledeteccion",
+        "ciudad"
       ],
       "summary_es": null,
-      "classification_note": "GNN urban temperature reconstruction from sensors",
+      "classification_note": "Graph neural reconstruction of urban temperature fields from sparse sensors",
       "year": 2026,
       "volume": "152"
     },
@@ -18240,21 +18708,19 @@
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726009807?dgcid=rss_sd_all",
       "authors": "Qikang Zhong, Zhe Li, Yining Peng, Yue Chen, Tianxiang Long",
       "category_primary": {
-        "code": "VEG",
-        "name": "Vegetación y arbolado urbano",
-        "color": "#3F7C6B"
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
       },
       "category_secondary": {
-        "code": "CLI",
-        "name": "Clima urbano y confort térmico"
+        "code": "INF",
+        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
       },
       "tags": [
-        "ciudad",
-        "teledeteccion",
-        "modelacion"
+        "ciudad"
       ],
       "summary_es": null,
-      "classification_note": "Contrastes térmicos alrededor de espacios verdes",
+      "classification_note": "Type-specific thermal contrasts around urban green spaces in megacity",
       "year": 2026,
       "volume": "152"
     },
@@ -18559,12 +19025,10 @@
       },
       "category_secondary": null,
       "tags": [
-        "comparacion_entre_ciudades",
-        "teledeteccion",
-        "modelacion"
+        "comparacion_entre_ciudades"
       ],
       "summary_es": null,
-      "classification_note": "Isla de calor superficial uniforme en ciudades globales",
+      "classification_note": "Surface heat island exposure becoming uniform worldwide",
       "year": 2026,
       "volume": "152"
     },
@@ -18664,11 +19128,20 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010127?dgcid=rss_sd_all",
       "authors": "Ao Qi, Zhangxian Feng, Mingke Xie, Shijun Wang, Qiao Li",
-      "category_primary": null,
-      "category_secondary": null,
-      "tags": [],
+      "category_primary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos",
+        "color": "#6B7180"
+      },
+      "category_secondary": {
+        "code": "PAI",
+        "name": "Ecología del paisaje y conectividad"
+      },
+      "tags": [
+        "ciudad"
+      ],
       "summary_es": null,
-      "classification_note": "Vitalidad urbana y ML, fuera de taxonomía ecológica",
+      "classification_note": "Urban vitality patterns under population shrinkage using ML",
       "year": 2026,
       "volume": "152"
     },
@@ -19045,7 +19518,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Smart cities energy transition, not urban ecology",
+      "classification_note": "Smart cities as digital catalysts for energy transition, not urban ecology",
       "year": 2026,
       "volume": "152"
     },
@@ -19118,16 +19591,14 @@
         "color": "#6B7180"
       },
       "category_secondary": {
-        "code": "INF",
-        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
+        "code": "AGU",
+        "name": "Agua, suelo e hidrología urbana"
       },
       "tags": [
-        "ciudad",
-        "modelacion",
-        "SIG"
+        "ciudad"
       ],
       "summary_es": null,
-      "classification_note": "Mapeo de susceptibilidad a inundaciones con CatBoost",
+      "classification_note": "Urban flood susceptibility mapping using CatBoost for planning support",
       "year": 2026,
       "volume": "152"
     },
@@ -19167,7 +19638,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Crecimiento verde sectorial y transición energética",
+      "classification_note": "Green growth and energy transition in emerging economies, not urban ecology",
       "year": 2026,
       "volume": "152"
     },
@@ -19249,15 +19720,16 @@
         "color": "#54718A"
       },
       "category_secondary": {
-        "code": "VEG",
-        "name": "Vegetación y arbolado urbano"
+        "code": "AGU",
+        "name": "Agua, suelo e hidrología urbana"
       },
       "tags": [
         "teledeteccion",
+        "ciudad",
         "Asia"
       ],
       "summary_es": null,
-      "classification_note": "LST, vegetation, pollution dynamics in Bursa",
+      "classification_note": "Six-year remote sensing of air pollution, vegetation, LST in Bursa, Türkiye",
       "year": 2026,
       "volume": "152"
     },
@@ -19300,7 +19772,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Retrofits energéticos residenciales, fuera taxonomía",
+      "classification_note": "Residential energy retrofits decision framework, not urban ecology focus",
       "year": 2026,
       "volume": "152"
     },
@@ -19495,7 +19967,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "E-bike ridership transport study, not ecology",
+      "classification_note": "E-bike ridership, not urban ecology",
       "year": 2026,
       "volume": "152"
     },
@@ -19632,12 +20104,10 @@
         "name": "Clima urbano y confort térmico"
       },
       "tags": [
-        "ciudad",
-        "observacion_de_campo",
         "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Exposición al calor en adultos mayores en Shanghai",
+      "classification_note": "Older adults outdoor heat exposure during heatwaves in Shanghai",
       "year": 2026,
       "volume": "152"
     },
@@ -19659,16 +20129,14 @@
         "color": "#54718A"
       },
       "category_secondary": {
-        "code": "MET",
-        "name": "Métodos, monitoreo y ciencia de datos"
+        "code": "PAI",
+        "name": "Ecología del paisaje y conectividad"
       },
       "tags": [
-        "ciudad",
-        "modelacion",
         "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Morfología urbana y emisiones de carbono en China",
+      "classification_note": "Urban morphology effects on carbon emissions using LCZ in Guangdong",
       "year": 2026,
       "volume": "152"
     },
@@ -19684,11 +20152,17 @@
       "doi": null,
       "url": "https://www.sciencedirect.com/science/article/pii/S221067072600990X?dgcid=rss_sd_all",
       "authors": "Yating Zhao, Yahong Dong, Minghui Liang, Jianqing Li",
-      "category_primary": null,
+      "category_primary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos",
+        "color": "#6B7180"
+      },
       "category_secondary": null,
-      "tags": [],
+      "tags": [
+        "Asia"
+      ],
       "summary_es": null,
-      "classification_note": "Evaluación ciclo de vida en Macao, fuera alcance",
+      "classification_note": "Environmental burdens assessment using RO-LCA in Macao",
       "year": 2026,
       "volume": "152"
     },
@@ -19801,7 +20275,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Carga de vehículos eléctricos, fuera de taxonomía",
+      "classification_note": "EV charging accessibility review, not urban ecology focus",
       "year": 2026
     },
     {
@@ -19846,12 +20320,10 @@
         "name": "Clima urbano y confort térmico"
       },
       "tags": [
-        "barrio",
-        "ciudad",
-        "observacion_de_campo"
+        "NorthAmerica"
       ],
       "summary_es": null,
-      "classification_note": "Inseguridad energética y temperaturas interiores en NYC",
+      "classification_note": "Housing characteristics linked to energy insecurity and indoor heat in NYC",
       "year": 2026,
       "volume": "152"
     },
@@ -20009,21 +20481,19 @@
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010000?dgcid=rss_sd_all",
       "authors": "Yihuan Zhou, Yuxuan Du, Jinhui Ma, Haijing Huang, Bo Wang, Junkang Song, Ke Wang",
       "category_primary": {
-        "code": "SAL",
-        "name": "Salud y bienestar socioambiental",
-        "color": "#8A6F8A"
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
       },
       "category_secondary": {
-        "code": "CLI",
-        "name": "Clima urbano y confort térmico"
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental"
       },
       "tags": [
-        "barrio",
-        "modelacion",
-        "teledeteccion"
+        "barrio"
       ],
       "summary_es": null,
-      "classification_note": "Equidad térmica bajo densificación urbana",
+      "classification_note": "Thermal equity under urban densification and within-block disparities",
       "year": 2026,
       "volume": "152"
     },
@@ -20124,7 +20594,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Cargadores de tranvía y movilidad, fuera de taxonomía",
+      "classification_note": "Tram charger deployment optimization, not urban ecology focus",
       "year": 2026,
       "volume": "152"
     },
@@ -20274,16 +20744,14 @@
         "color": "#54718A"
       },
       "category_secondary": {
-        "code": "MET",
-        "name": "Métodos, monitoreo y ciencia de datos"
+        "code": "PAI",
+        "name": "Ecología del paisaje y conectividad"
       },
       "tags": [
-        "comparacion_entre_ciudades",
-        "modelacion",
         "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Factores urbanos e isla de calor en ciudades chinas",
+      "classification_note": "Urban factors on surface UHI intensity across Chinese cities using LCZ",
       "year": 2026,
       "volume": "152"
     },
@@ -20309,12 +20777,10 @@
         "name": "Planificación, gobernanza y gestión urbana"
       },
       "tags": [
-        "ciudad",
-        "modelacion",
-        "observacion_de_campo"
+        "ciudad"
       ],
       "summary_es": null,
-      "classification_note": "Análisis multicriterio de infraestructura azul-verde",
+      "classification_note": "Multicriteria decision analysis of blue-green infrastructure performance",
       "year": 2026,
       "volume": "152"
     },
@@ -20362,17 +20828,20 @@
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726009558?dgcid=rss_sd_all",
       "authors": "Ying Liao, Aleksi Räsänen, Jarkko Saarinen, Harri Antikainen",
       "category_primary": {
-        "code": "INF",
-        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza",
-        "color": "#4D7880"
+        "code": "RES",
+        "name": "Restauración y manejo ecológico",
+        "color": "#8A684F"
       },
       "category_secondary": {
-        "code": "AGU",
-        "name": "Agua, suelo e hidrología urbana"
+        "code": "INF",
+        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
       },
-      "tags": [],
+      "tags": [
+        "modelacion",
+        "ciudad"
+      ],
       "summary_es": null,
-      "classification_note": "Social-ecological resilience to urban flooding",
+      "classification_note": "Multi-scale assessment of social-ecological resilience to urban flooding",
       "year": 2026,
       "volume": "152"
     },
@@ -20398,12 +20867,10 @@
         "name": "Ecología del paisaje y conectividad"
       },
       "tags": [
-        "comparacion_entre_ciudades",
-        "modelacion",
-        "teledeteccion"
+        "comparacion_entre_ciudades"
       ],
       "summary_es": null,
-      "classification_note": "Patrones morfológicos de isla de calor urbana",
+      "classification_note": "Morphological patterns of UHI dynamics across diurnal and climatic contexts",
       "year": 2026,
       "volume": "152"
     },
@@ -20921,7 +21388,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Vulnerabilidad a ruido de tráfico, fuera de taxonomía",
+      "classification_note": "Building vulnerability to traffic noise, not urban ecology focus",
       "year": 2026,
       "volume": "152"
     },
@@ -20978,12 +21445,11 @@
         "name": "Clima urbano y confort térmico"
       },
       "tags": [
-        "ciudad",
-        "modelacion",
-        "Asia"
+        "Asia",
+        "SIG"
       ],
       "summary_es": null,
-      "classification_note": "Desagregación de emisiones de carbono a 100m en China",
+      "classification_note": "Urban carbon emission downscaling using GNNWR in Hangzhou",
       "year": 2026,
       "volume": "152"
     },
@@ -21054,21 +21520,20 @@
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010061?dgcid=rss_sd_all",
       "authors": "Shuping Huang, Tiantian Wang, Xiong Yao, Fanhua Kong, Qiuhong Huang, Jiehui Zhang",
       "category_primary": {
-        "code": "VEG",
-        "name": "Vegetación y arbolado urbano",
-        "color": "#3F7C6B"
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
       },
       "category_secondary": {
-        "code": "CLI",
-        "name": "Clima urbano y confort térmico"
+        "code": "VEG",
+        "name": "Vegetación y arbolado urbano"
       },
       "tags": [
         "árboles",
-        "sitio",
         "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Árboles, confort térmico y carbono en cañones urbanos",
+      "classification_note": "Tree morphology effects on thermal comfort and carbon storage",
       "year": 2026,
       "volume": "152"
     },
@@ -21191,16 +21656,14 @@
         "color": "#54718A"
       },
       "category_secondary": {
-        "code": "MET",
-        "name": "Métodos, monitoreo y ciencia de datos"
+        "code": "PAI",
+        "name": "Ecología del paisaje y conectividad"
       },
       "tags": [
-        "ciudad",
-        "modelacion",
         "Africa"
       ],
       "summary_es": null,
-      "classification_note": "Rechazo de calor HVAC e isla de calor en Marrakech",
+      "classification_note": "HVAC heat rejection and UHI intensification in Marrakesh, Morocco",
       "year": 2026,
       "volume": "152"
     },
@@ -21217,21 +21680,19 @@
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726009753?dgcid=rss_sd_all",
       "authors": "Huihui Zhao, Yufan Zheng, Yunfei Gao, Zhaoji Wu, Wenfang He, Yongchao Zhai, Lihua Zhao",
       "category_primary": {
-        "code": "SAL",
-        "name": "Salud y bienestar socioambiental",
-        "color": "#8A6F8A"
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
       },
       "category_secondary": {
-        "code": "CLI",
-        "name": "Clima urbano y confort térmico"
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental"
       },
       "tags": [
-        "barrio",
-        "observacion_de_campo",
-        "modelacion"
+        "barrio"
       ],
       "summary_es": null,
-      "classification_note": "Exposición peatonal al calor para intervenciones",
+      "classification_note": "Pedestrian heat exposure diagnosis for cooling interventions",
       "year": 2026,
       "volume": "152"
     },
@@ -21312,7 +21773,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "LLMs para renovación comunitaria, fuera alcance",
+      "classification_note": "LLM method for community space renewal, not urban ecology focus",
       "year": 2026,
       "volume": "152"
     },
@@ -21400,12 +21861,10 @@
         "name": "Métodos, monitoreo y ciencia de datos"
       },
       "tags": [
-        "ciudad",
-        "modelacion",
         "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Resiliencia de distritos históricos a múltiples riesgos",
+      "classification_note": "Historical districts resilience to multiple hazards in Hankou, China",
       "year": 2026,
       "volume": "152"
     },
@@ -21470,9 +21929,11 @@
         "code": "SAL",
         "name": "Salud y bienestar socioambiental"
       },
-      "tags": [],
+      "tags": [
+        "observacion_de_campo"
+      ],
       "summary_es": null,
-      "classification_note": "Urban heat effects on jogging and mental health",
+      "classification_note": "Urban heat effects on jogging intensity and perceived depressiveness",
       "year": 2026,
       "volume": "152"
     },
@@ -21518,12 +21979,10 @@
         "name": "Ecología del paisaje y conectividad"
       },
       "tags": [
-        "ciudad",
-        "modelacion",
-        "teledeteccion"
+        "ciudad"
       ],
       "summary_es": null,
-      "classification_note": "Interacción calor-contaminación y forma urbana",
+      "classification_note": "Higher order interaction of heat and pollution coupling by urban form",
       "year": 2026,
       "volume": "152"
     },
@@ -21572,7 +22031,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Redes de salud urbana, fuera de taxonomía ecológica",
+      "classification_note": "Healthcare service networks vulnerability, not urban ecology focus",
       "year": 2026,
       "volume": "152"
     },
@@ -21598,12 +22057,10 @@
         "name": "Clima urbano y confort térmico"
       },
       "tags": [
-        "ciudad",
-        "modelacion",
-        "teledeteccion"
+        "ciudad"
       ],
       "summary_es": null,
-      "classification_note": "Apoyo político para transición de calor urbano",
+      "classification_note": "Heat-transition policy support for municipal implementation",
       "year": 2026,
       "volume": "152"
     },
@@ -21684,7 +22141,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Innovación verde y resiliencia energética, fuera",
+      "classification_note": "Green innovation and energy system resilience, not urban ecology focus",
       "year": 2026,
       "volume": "152"
     },
@@ -21734,7 +22191,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "IA generativa para energía y tráfico, fuera alcance",
+      "classification_note": "AI for urban energy and traffic management, not urban ecology focus",
       "year": 2026,
       "volume": "152"
     },
@@ -21856,7 +22313,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Patrones globales de cargadores EV, fuera taxonomía",
+      "classification_note": "Global EV charging station siting patterns, not urban ecology focus",
       "year": 2026,
       "volume": "152"
     },
@@ -22108,7 +22565,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Sistemas alimentarios urbanos en Londres, fuera",
+      "classification_note": "Urban food systems equity and resilience in London, not urban ecology focus",
       "year": 2026,
       "volume": "152"
     },
@@ -22238,7 +22695,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Recuperación de datos energéticos, fuera taxonomía",
+      "classification_note": "Building energy load recovery, not urban ecology focus",
       "year": 2026,
       "volume": "152"
     },
@@ -22397,12 +22854,10 @@
         "name": "Clima urbano y confort térmico"
       },
       "tags": [
-        "sitio",
-        "experimento",
-        "observacion_de_campo"
+        "Tropicos"
       ],
       "summary_es": null,
-      "classification_note": "Respuesta térmica de niños en clima subtropical",
+      "classification_note": "Children thermal sensation during outdoor exercise in subtropical climate",
       "year": 2026,
       "volume": "152"
     },
@@ -22963,12 +23418,11 @@
         "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
       },
       "tags": [
-        "ciudad",
-        "conectividad_ecologica",
-        "Asia"
+        "Asia",
+        "conectividad_ecologica"
       ],
       "summary_es": null,
-      "classification_note": "Resiliencia de red ecológica multi-escala en Beijing",
+      "classification_note": "Cross-scale cascading failure in Beijing urban ecological network",
       "year": 2026,
       "volume": "152"
     },
@@ -23300,12 +23754,10 @@
         "name": "Clima urbano y confort térmico"
       },
       "tags": [
-        "ciudad",
-        "teledeteccion",
         "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Sumidero de carbono en espacios verdes en Beijing",
+      "classification_note": "Carbon sink performance of urban green spaces across LCZ in Beijing",
       "year": 2026,
       "volume": "152"
     },
@@ -23396,7 +23848,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Tecnología y comunidad LGBTQIA+, fuera de alcance",
+      "classification_note": "LGBTQIA+ mobility needs, not urban ecology focus",
       "year": 2026,
       "volume": "152"
     },
@@ -23588,21 +24040,19 @@
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726009856?dgcid=rss_sd_all",
       "authors": "Xijing Li, Yan Song, Ying Yu",
       "category_primary": {
-        "code": "SAL",
-        "name": "Salud y bienestar socioambiental",
-        "color": "#8A6F8A"
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
       },
       "category_secondary": {
-        "code": "INF",
-        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental"
       },
       "tags": [
-        "barrio",
-        "ciudad",
-        "teledeteccion"
+        "NorthAmerica"
       ],
       "summary_es": null,
-      "classification_note": "Inequidad espacial de enfriamiento en vecindarios",
+      "classification_note": "Spatial inequity of green infrastructure cooling in redlined neighborhoods",
       "year": 2026,
       "volume": "152"
     },
@@ -23619,21 +24069,19 @@
       "url": "https://www.sciencedirect.com/science/article/pii/S2210670726009868?dgcid=rss_sd_all",
       "authors": "Marcus White, Xiaoran Huang, Nano Langenheim, Tianyi Yang, Robyn Schofield, David O’Reily, Stephen J. Livesley, Sachith Seneviratne, Mark Stevenson",
       "category_primary": {
-        "code": "MET",
-        "name": "Métodos, monitoreo y ciencia de datos",
-        "color": "#6B7180"
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
       },
       "category_secondary": {
-        "code": "CLI",
-        "name": "Clima urbano y confort térmico"
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
       },
       "tags": [
-        "ciudad",
-        "modelacion",
-        "teledeteccion"
+        "ciudad"
       ],
       "summary_es": null,
-      "classification_note": "Gemelo digital 3D para sombra en aceras",
+      "classification_note": "3D digital-twin framework for footpath shade in heat resilience planning",
       "year": 2026,
       "volume": "152"
     },
@@ -23939,7 +24387,7 @@
       "category_secondary": null,
       "tags": [],
       "summary_es": null,
-      "classification_note": "Análisis de redes sociales sobre inundaciones, fuera",
+      "classification_note": "Social media discourse on Pakistan floods, not urban ecology focus",
       "year": 2026,
       "volume": "152"
     },
@@ -24098,12 +24546,10 @@
         "name": "Clima urbano y confort térmico"
       },
       "tags": [
-        "ciudad",
-        "modelacion",
         "Asia"
       ],
       "summary_es": null,
-      "classification_note": "Redes de asociación de emisiones de carbono urbanas",
+      "classification_note": "Urban carbon emission networks using spatial graph contrastive learning",
       "year": 2026,
       "volume": "152"
     },
@@ -26655,6 +27101,31 @@
       "year": 2026
     },
     {
+      "article_id": "art_3f7d16e3b2aa1e373a47",
+      "title": "“We are beautiful.” Creating political and societal traction through multi-stakeholder participation. Insights from 12 European cities' processes of establishing Food Policy Councils.",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-09",
+      "publication_date": "2026-09-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126006499?dgcid=rss_sd_all",
+      "authors": "Rachel Reckinger, Laura Fernández-Casal, Julia Pinedo-Gil, Anders Eika, Einar Braathen, Nina Isabella Moeller, Danielle Wilde",
+      "category_primary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana",
+        "color": "#8A704E"
+      },
+      "category_secondary": null,
+      "tags": [
+        "Europa"
+      ],
+      "summary_es": null,
+      "classification_note": "Food Policy Councils in European cities",
+      "year": 2026
+    },
+    {
       "article_id": "art_6cb6e6dd1b11bea02ccd",
       "title": "Urban morphology and daytime surface heat production in a rapidly transforming tropical megacity: Evidence from Ho Chi Minh City, Viet Nam",
       "journal": "Urban Climate",
@@ -26890,6 +27361,31 @@
       "volume": "69"
     },
     {
+      "article_id": "art_c58c850ff62b96418550",
+      "title": "State-led flexibility through temporary land use: Governing time-bounded land rights in urban China",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-09",
+      "publication_date": "2026-09-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007535?dgcid=rss_sd_all",
+      "authors": "Jie Guo, Zhiwei Du",
+      "category_primary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana",
+        "color": "#8A704E"
+      },
+      "category_secondary": null,
+      "tags": [
+        "Asia"
+      ],
+      "summary_es": null,
+      "classification_note": "Temporary land use governance in China",
+      "year": 2026
+    },
+    {
       "article_id": "art_95b27a0c450f7eeb822d",
       "title": "Spatiotemporal variations and factors associated with surface urban heat islands in South Asia",
       "journal": "Urban Climate",
@@ -27075,6 +27571,27 @@
       "volume": "69"
     },
     {
+      "article_id": "art_2d2af56a6b8a70cff191",
+      "title": "Not too far from the madding crowd. Tourism-led growth and urban dynamics in the Kansai region before and after the coronavirus pandemics",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-09",
+      "publication_date": "2026-09-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126005482?dgcid=rss_sd_all",
+      "authors": "Sophie Buhnik",
+      "category_primary": null,
+      "category_secondary": null,
+      "tags": [
+        "Asia"
+      ],
+      "summary_es": null,
+      "classification_note": "Tourism urban dynamics Kansai region",
+      "year": 2026
+    },
+    {
       "article_id": "art_0723f68e9a6b54289eec",
       "title": "Neighborhood-level cumulative heat as a factor in estimating heat-related mortality disparity: An assessment of cardiovascular mortality in Hong Kong",
       "journal": "Urban Climate",
@@ -27228,6 +27745,31 @@
       "classification_note": "Proyecto rejuvenecimiento climático Viena Austria percepción",
       "year": 2026,
       "volume": "69"
+    },
+    {
+      "article_id": "art_682cf1abc8acaadf1723",
+      "title": "Institutions, inclusive innovation, and the post-industrial city: Why equitable development will fail without attention to local politics",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-09",
+      "publication_date": "2026-09-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007651?dgcid=rss_sd_all",
+      "authors": "Allison Bramwell",
+      "category_primary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana",
+        "color": "#8A704E"
+      },
+      "category_secondary": null,
+      "tags": [
+        "NorthAmerica"
+      ],
+      "summary_es": null,
+      "classification_note": "Inclusive innovation in post-industrial city",
+      "year": 2026
     },
     {
       "article_id": "art_c0c49f2dd2f13c627632",
@@ -27615,6 +28157,46 @@
       "volume": "69"
     },
     {
+      "article_id": "art_bdbe4cb049b5200f6eea",
+      "title": "Built environment determinants of e-scooter route deviations: A macro- and micro-scale analysis",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-09",
+      "publication_date": "2026-09-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007407?dgcid=rss_sd_all",
+      "authors": "Gyounghoon Chun, Kaihan Zhang, Reuben Tamakloe, Taeho Oh, Inhi Kim",
+      "category_primary": null,
+      "category_secondary": null,
+      "tags": [],
+      "summary_es": null,
+      "classification_note": "E-scooter route deviations analysis",
+      "year": 2026
+    },
+    {
+      "article_id": "art_989e16702569d9fa4b42",
+      "title": "Behaviorally calibrated metrics for comparing alcohol outlet configurations along after-work walking commutes in Mannheim, Germany",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-09",
+      "publication_date": "2026-09-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007341?dgcid=rss_sd_all",
+      "authors": "Nir Fulman, Abdulkadir Memduhoğlu, Johannes Huber, Alexander Zipf",
+      "category_primary": null,
+      "category_secondary": null,
+      "tags": [
+        "Europa"
+      ],
+      "summary_es": null,
+      "classification_note": "Alcohol outlet configurations Mannheim",
+      "year": 2026
+    },
+    {
       "article_id": "art_d0a785a3dc85a9d6abfe",
       "title": "Automatic mapping of urban heat islands based on high-resolution climate simulations with application to French cities",
       "journal": "Urban Climate",
@@ -27675,6 +28257,55 @@
       "volume": "69"
     },
     {
+      "article_id": "art_5e8b5896c5292bd06fde",
+      "title": "A race without rules: Industrial transfer, competition, and the coordination dilemmas in the Shanxi-Shaanxi-Henan Region",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-09",
+      "publication_date": "2026-09-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007298?dgcid=rss_sd_all",
+      "authors": "Yuanfang Zhang, Shuying Wang",
+      "category_primary": null,
+      "category_secondary": null,
+      "tags": [
+        "Asia"
+      ],
+      "summary_es": null,
+      "classification_note": "Industrial transfer in Chinese region",
+      "year": 2026
+    },
+    {
+      "article_id": "art_3a2d331c5b02027469eb",
+      "title": "15-min education circle: Multi-stage accessibility assessment and inequality-reduction capacity—A case study of Beijing, China",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-09",
+      "publication_date": "2026-09-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007389?dgcid=rss_sd_all",
+      "authors": "Keyu Zhu, Shuaiang Zhu, Xiaorui Yan",
+      "category_primary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana",
+        "color": "#8A704E"
+      },
+      "category_secondary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental"
+      },
+      "tags": [
+        "Asia"
+      ],
+      "summary_es": null,
+      "classification_note": "15-min education accessibility in Beijing",
+      "year": 2026
+    },
+    {
       "article_id": "art_53b7bde816b5cda7a808",
       "title": "Exploring more‐than‐human ethics and the digital dimensions of nature recovery through an interactive fiction game",
       "journal": "People and Nature",
@@ -27730,6 +28361,456 @@
       ],
       "summary_es": null,
       "classification_note": "Paradoja diversidad árboles periurbanos teorías cuidado",
+      "year": 2026
+    },
+    {
+      "article_id": "art_afbdbaac17b0b043928e",
+      "title": "What influences the social acceptance of floating urban developments? Insights from a floating neighborhood in Amsterdam",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007729?dgcid=rss_sd_all",
+      "authors": "Sonja Rombach, Britta Restemeyer, Margo van den Brink, Elizabeth MacAfee, Ina Horlings",
+      "category_primary": null,
+      "category_secondary": null,
+      "tags": [],
+      "summary_es": null,
+      "classification_note": "Desarrollo flotante, fuera de taxonomía",
+      "year": 2026
+    },
+    {
+      "article_id": "art_7380443219a2932d4d5b",
+      "title": "Urban vertical equity under the Matthew Effect: A case study of spatial differentiation of housing prices in Nanjing",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007663?dgcid=rss_sd_all",
+      "authors": "Xiqian Wang, Jingxuan Hu, Zhijie Yang",
+      "category_primary": null,
+      "category_secondary": null,
+      "tags": [],
+      "summary_es": null,
+      "classification_note": "Equidad vivienda precios, fuera de taxonomía",
+      "year": 2026
+    },
+    {
+      "article_id": "art_12214b3743c268edfa3f",
+      "title": "Unravelling the dual displacement risks of urban renewal: A causal inference framework integrating double machine learning and XAI",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007584?dgcid=rss_sd_all",
+      "authors": "Guang Li, Wei Li, Chuan Lin, Chuanzhun Sun, Yinxin Su, Jingna Liang, Yilun Liu",
+      "category_primary": null,
+      "category_secondary": null,
+      "tags": [],
+      "summary_es": null,
+      "classification_note": "Urban renewal displacement risks framework",
+      "year": 2026
+    },
+    {
+      "article_id": "art_2686151a4b9dfb9d8b1b",
+      "title": "Toward inclusive city-regions: How inter-city cooperation shapes cultural-symbolic mobility",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007766?dgcid=rss_sd_all",
+      "authors": "Xuelian Li, Tianlan Xia, Yuanshuo Xu",
+      "category_primary": null,
+      "category_secondary": null,
+      "tags": [],
+      "summary_es": null,
+      "classification_note": "Cooperación interurbana, fuera de taxonomía",
+      "year": 2026
+    },
+    {
+      "article_id": "art_c53cd27005f6a1079926",
+      "title": "The perforated metropolis: Enclavisation and the morphological transformation of Istanbul (2000–2026)",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007705?dgcid=rss_sd_all",
+      "authors": "Arda Inceoglu",
+      "category_primary": {
+        "code": "PAI",
+        "name": "Ecología del paisaje y conectividad",
+        "color": "#65758A"
+      },
+      "category_secondary": null,
+      "tags": [],
+      "summary_es": null,
+      "classification_note": "Morphological transformation of Istanbul",
+      "year": 2026
+    },
+    {
+      "article_id": "art_cedb297f36cd0423d4fb",
+      "title": "Optimizing 2D/3D urban form for cooling and jogging support across local climate zones in Shanghai: A machine learning and multi-objective approach",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007717?dgcid=rss_sd_all",
+      "authors": "Qikang Zhong, Zhe Li, Tianxiang Long, Congying Fang, Yue Chen, Minjia Huang",
+      "category_primary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico",
+        "color": "#54718A"
+      },
+      "category_secondary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
+      },
+      "tags": [
+        "Asia"
+      ],
+      "summary_es": null,
+      "classification_note": "Urban form optimization for cooling Shanghai",
+      "year": 2026
+    },
+    {
+      "article_id": "art_a626c094e3b741f07250",
+      "title": "Nonlinear relationships between public space recreational services and mental well-being: Mediating roles of passive and active exposure",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007420?dgcid=rss_sd_all",
+      "authors": "Danli Zhu, Mao Fan, Xinran Wang, Ziluo Huang, Yang Hong, Yuxiang Tian, Mingzhu Fang, Xiaomin Tang",
+      "category_primary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental",
+        "color": "#8A6F8A"
+      },
+      "category_secondary": {
+        "code": "SER",
+        "name": "Servicios ecosistémicos"
+      },
+      "tags": [],
+      "summary_es": null,
+      "classification_note": "Public space services and mental well-being",
+      "year": 2026
+    },
+    {
+      "article_id": "art_9680cdfe739cdb603ad2",
+      "title": "Negotiating city futures: Foundation-driven urban development in the governance gap",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007626?dgcid=rss_sd_all",
+      "authors": "Jeeson Oh",
+      "category_primary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana",
+        "color": "#8A704E"
+      },
+      "category_secondary": null,
+      "tags": [
+        "ciudad"
+      ],
+      "summary_es": null,
+      "classification_note": "Gobernanza desarrollo urbano fundaciones",
+      "year": 2026
+    },
+    {
+      "article_id": "art_6ab4144b53757dc7516d",
+      "title": "Measuring overlapping suburbanization and peri-urbanization processes in Warsaw Metropolitan Area",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007262?dgcid=rss_sd_all",
+      "authors": "Dorota Mantey",
+      "category_primary": {
+        "code": "PAI",
+        "name": "Ecología del paisaje y conectividad",
+        "color": "#65758A"
+      },
+      "category_secondary": {
+        "code": "MET",
+        "name": "Métodos, monitoreo y ciencia de datos"
+      },
+      "tags": [
+        "Europa"
+      ],
+      "summary_es": null,
+      "classification_note": "Suburbanization processes in Warsaw",
+      "year": 2026
+    },
+    {
+      "article_id": "art_4b14d332b1736daeb9ff",
+      "title": "Managing curb space in smart cities: Opportunities and challenges for emerging urban mobility",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S026427512600747X?dgcid=rss_sd_all",
+      "authors": "Suryakant Buchunde, Merkebe Getachew Demissie, Yili (Kelly) Tang",
+      "category_primary": null,
+      "category_secondary": null,
+      "tags": [],
+      "summary_es": null,
+      "classification_note": "Gestión bordillos movilidad, fuera de taxonomía",
+      "year": 2026
+    },
+    {
+      "article_id": "art_bc72133f403c56e84272",
+      "title": "Investigating data center site planning of major ICT companies in the U.S.: A spatial and methodological framework",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007419?dgcid=rss_sd_all",
+      "authors": "Seung Jun Choi, Kijin Seong, Junfeng Jiao",
+      "category_primary": null,
+      "category_secondary": null,
+      "tags": [
+        "NorthAmerica"
+      ],
+      "summary_es": null,
+      "classification_note": "Data center site planning US companies",
+      "year": 2026
+    },
+    {
+      "article_id": "art_13c39137fa766b045af6",
+      "title": "How culture shapes cities' economic resilience: Global evidence on individualism-collectivism",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007511?dgcid=rss_sd_all",
+      "authors": "Lei Chen, Fenjie Long, Lei Li, Jianing Liu, Longfei Zheng",
+      "category_primary": null,
+      "category_secondary": null,
+      "tags": [],
+      "summary_es": null,
+      "classification_note": "Resiliencia económica cultural, fuera de taxonomía",
+      "year": 2026
+    },
+    {
+      "article_id": "art_bd7e8c1b4640d45551d3",
+      "title": "From the ground(water) up: How households are reshaping post-drought urban resilience in Cape Town",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007638?dgcid=rss_sd_all",
+      "authors": "Johan Enqvist, Anna Taylor, Adrian Healy, Maya Greyling",
+      "category_primary": {
+        "code": "AGU",
+        "name": "Agua, suelo e hidrología urbana",
+        "color": "#397A91"
+      },
+      "category_secondary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana"
+      },
+      "tags": [
+        "ciudad",
+        "Africa"
+      ],
+      "summary_es": null,
+      "classification_note": "Resiliencia hídrica post-sequía en Ciudad del Cabo",
+      "year": 2026
+    },
+    {
+      "article_id": "art_f25ee7c0d19d47a5dd30",
+      "title": "From stress to strategy – Conceptualizing urban infrastructure transformation under climate pressure",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S026427512600750X?dgcid=rss_sd_all",
+      "authors": "Laura Müller, Dirk Scheer",
+      "category_primary": {
+        "code": "INF",
+        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza",
+        "color": "#4D7880"
+      },
+      "category_secondary": {
+        "code": "CLI",
+        "name": "Clima urbano y confort térmico"
+      },
+      "tags": [],
+      "summary_es": null,
+      "classification_note": "Urban infrastructure transformation climate",
+      "year": 2026
+    },
+    {
+      "article_id": "art_30926990de52cf10185d",
+      "title": "Freight in the 15-min city: An exploration of key concepts",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007079?dgcid=rss_sd_all",
+      "authors": "Daniela Paddeu, Lóránt Tavasszy",
+      "category_primary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana",
+        "color": "#8A704E"
+      },
+      "category_secondary": {
+        "code": "INF",
+        "name": "Infraestructura verde-azul y soluciones basadas en naturaleza"
+      },
+      "tags": [],
+      "summary_es": null,
+      "classification_note": "Freight in 15-min city concept",
+      "year": 2026
+    },
+    {
+      "article_id": "art_cb8cc31ffc972eed59ba",
+      "title": "Exploring the role of built environment and regional context in promoting bicycle commuting: A neighborhood-level analysis in the United States",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007547?dgcid=rss_sd_all",
+      "authors": "Abbas Sheykhfard, Nicholas N. Ferenchak",
+      "category_primary": null,
+      "category_secondary": null,
+      "tags": [],
+      "summary_es": null,
+      "classification_note": "Transporte urbano, fuera de taxonomía",
+      "year": 2026
+    },
+    {
+      "article_id": "art_8712537c3e3f70cbf847",
+      "title": "Do local politicians share their constituents' attitudes on housing policy?",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007614?dgcid=rss_sd_all",
+      "authors": "Alex B. Rivard, Jack Lucas",
+      "category_primary": null,
+      "category_secondary": null,
+      "tags": [],
+      "summary_es": null,
+      "classification_note": "Actitudes políticos vivienda, fuera de taxonomía",
+      "year": 2026
+    },
+    {
+      "article_id": "art_d26c8cd3c8a6ec8d790d",
+      "title": "Data-driven bike-sharing rebalancing for smart cities: Reinforcement learning, operational constraints, and service-cost trade-offs",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007699?dgcid=rss_sd_all",
+      "authors": "Igor Betkier, Wojciech Dawid",
+      "category_primary": null,
+      "category_secondary": null,
+      "tags": [],
+      "summary_es": null,
+      "classification_note": "Bike-sharing rebalancing reinforcement learning",
+      "year": 2026
+    },
+    {
+      "article_id": "art_6e648a5bda5e16c3eefc",
+      "title": "Assessing urban heatwave vulnerability through a multiscale and multicriteria GIS-based approach: Evidence from three Spanish cities",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007468?dgcid=rss_sd_all",
+      "authors": "Laura Quesada-Ganuza, Irantzu Álvarez González, Ane Villaverde García, Leire Garmendia Arrieta",
+      "category_primary": null,
+      "category_secondary": null,
+      "tags": [],
+      "summary_es": null,
+      "classification_note": "Respuesta incompleta o inválida en dos lotes; requiere revisión manual",
+      "year": 2026
+    },
+    {
+      "article_id": "art_a5a1743012383f105b85",
+      "title": "A spatial point pattern analysis of public and private urban social facilities in Barcelona. A balanced and equitable model?",
+      "journal": "Cities",
+      "consultation_month": "2026-12",
+      "published_at": null,
+      "published_month": "2026-08",
+      "publication_date": "2026-08-01",
+      "date_precision": "month",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007730?dgcid=rss_sd_all",
+      "authors": "Joan Carles Martori, Raymond Lagonigro, Ricardo Iglesias-Pascual",
+      "category_primary": {
+        "code": "PLA",
+        "name": "Planificación, gobernanza y gestión urbana",
+        "color": "#8A704E"
+      },
+      "category_secondary": {
+        "code": "SAL",
+        "name": "Salud y bienestar socioambiental"
+      },
+      "tags": [
+        "Europa"
+      ],
+      "summary_es": null,
+      "classification_note": "Urban social facilities equity Barcelona",
       "year": 2026
     },
     {
